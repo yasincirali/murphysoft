@@ -1,15 +1,16 @@
 # Birdie Smash Gizlilik Politikası
 
-Sürüm: 2 · Yürürlük: 7 Kasım 2026
+Sürüm: 3 · Yürürlük: 29 Kasım 2026
 
 Birdie Smash, bağımsız geliştirici Murphysoft'un badminton oyunudur. Bu metin oyunun gerçekte ne yaptığını anlatır.
 
 ## Kısaca
 
-- Biz kişisel veri toplamayız, senin hakkında hiçbir veri almayız. Sunucumuz yoktur.
+- Kendi sunucumuz yoktur, senin hakkında kişisel veri almayız.
+- Çevrim içi maç isteğe bağlıdır. Apple'ın Game Center'ı ve Unity Gaming Services kullanılır; ikisi de anonim bir oyuncu kimliğiyle çalışır, oyunda yazdığın ad onlara gönderilmez ("Çevrim içi maçlar" bölümü).
 - Hesap açman gerekmez. Ad, e-posta ya da telefon numarası istenmez.
-- Oyun Google AdMob reklamları gösterir: menüde küçük bir şerit ve yalnız sen istersen maç sonunda ek Tüy için kısa bir video. Google'ın reklam hizmeti bu reklamları göstermek için bazı cihaz verilerini işler ("Reklamlar" bölümü).
-- Apple hizmetleri: isteğe bağlı satın alma için App Store, ilerlemeni yedeklemek için iCloud, başarımlar için Game Center.
+- Oyun Google AdMob reklamları gösterir: menüde küçük bir şerit, istersen maç sonunda ek Tüy için kısa bir video, final ya da çevrim içi maçtan sonra da atlayabileceğin bir ödüllü video. Google'ın reklam hizmeti bu reklamları göstermek için bazı cihaz verilerini işler ("Reklamlar" bölümü).
+- Apple hizmetleri: isteğe bağlı satın alma için App Store, ilerlemeni yedeklemek için iCloud, başarımlar ve arkadaşınla maç için Game Center.
 - Bize ait analitik ya da izleme aracı yoktur.
 
 ## Cihazında kalanlar
@@ -33,11 +34,23 @@ Oyunda Tüy paketi satın alabilirsin. Ödemeyi baştan sona Apple, App Store ü
 
 ## Game Center (isteğe bağlı)
 
-Birdie Smash başarımlar için Apple'ın Game Center hizmetini kullanabilir. Giriş yapmak zorunlu değildir. Giriş yaparsan oyun yalnızca açtığın başarımları bildirir; bu bilgi bize değil Apple'a gider. Oyun adını, e-postanı ya da arkadaş listeni okumaz, oyuncu kimliğini saklamaz ve başka bir yere göndermez. Kapatmak için: iPhone Ayarlar › Game Center.
+Birdie Smash başarımlar ve arkadaşınla maç için Apple'ın Game Center hizmetini kullanabilir. Giriş yapmak zorunlu değildir. Giriş yaparsan oyun açtığın başarımları Apple'a bildirir. Arkadaş sayfasını açtığında iOS, oyunun Game Center arkadaş listeni görüp göremeyeceğini sorar; izin verirsen liste yalnız arkadaşını davet edebilmen için telefonunda gösterilir, saklanmaz ve bize gönderilmez. Davetler ve arkadaşınla maçın verisi (vuruş konumları ve skor) Apple'ın Game Center'ı üzerinden gider. Oyun e-postanı okumaz, oyuncu kimliğini başka bir yere göndermez. Kapatmak için: iPhone Ayarlar › Game Center.
+
+## Çevrim içi maçlar (Unity Gaming Services, isteğe bağlı)
+
+Oda koduyla oynama, dereceli rakip bulma ve çevrim içi sıralama Unity Gaming Services'i (Unity Technologies) kullanır. Çevrim içi sayfayı açana kadar hiçbir şey gönderilmez. Açtığında:
+
+- Unity telefonun için anonim bir oyuncu kimliği oluşturur. Bu kimlik adına, e-postana ya da Apple Hesabına bağlı değildir.
+- Çevrim içi maç sırasında maç verisi (vuruş konumları ve skor) Unity'nin aktarma sunucularından rakibine anlık geçer, saklanmaz.
+- Dereceli rakip ararken puanın kısa süre bir bekleme odasında tutulur ki benzer puanlı bir oyuncu seni bulsun; arama bitince silinir.
+- Dereceli maçtan sonra kupa puanın, anonim oyuncu kimliğin ve Unity'nin sana verdiği rastgele bir adla Unity'nin sıralama listesinde saklanır. Oyunda yazdığın ad gönderilmez.
+- Her internet hizmetinde olduğu gibi Unity'nin sunucuları seni bağlamak için IP adresini görür.
+
+Unity bu verileri kendi [gizlilik politikasıyla](https://unity.com/legal/privacy-policy) işler. Sıralamadaki kaydının silinmesini istersen puanının yanında görünen rastgele adla bize yaz.
 
 ## Reklamlar (Google AdMob)
 
-Oyun menüde bir şerit reklam ve maç sonunda "Ödüle +%50 · reklam izle"ye dokunursan kısa bir video reklam gösterir. Maç sırasında reklam yoktur, kendiliğinden açılan reklam yoktur.
+Oyun menüde bir şerit reklam ve maç sonunda "Ödüle +%50 · reklam izle"ye dokunursan kısa bir video reklam gösterir. Final ya da çevrim içi maçtan sonra ödüllü bir video kendiliğinden önerilir: video başlamadan kısa bir ekran ne kazanacağını söyler ve atlamanı sağlar. Maç sırasında reklam yoktur.
 
 Bu reklamları göstermek ve ölçmek için Google'ın AdMob hizmeti (Google LLC) telefonundan şu verileri alır: IP adresin, cihaz ve işletim sistemi türü, uygulama sürümü, yalnız izin verirsen reklam kimliği (aşağıda) ve reklamlarla nasıl etkileşime girdiğin. Google bunları kendi [gizlilik politikasıyla](https://policies.google.com/privacy) ve [uygulamalardan gelen verileri nasıl kullandığını anlattığı sayfadaki](https://policies.google.com/technologies/partner-sites) kurallarla işler. Bu veriler bize ulaşmaz.
 
@@ -47,7 +60,7 @@ Bu reklamları göstermek ve ölçmek için Google'ın AdMob hizmeti (Google LLC
 
 ## Ses, titreşim ve izinler
 
-Raket sesleri telefonunda üretilir. Titreşim telefonunun titreşim motorunu kullanır. Oyun mikrofon, kamera, konum, rehber, fotoğraf ya da bildirim izni istemez. İsteyebileceği tek izin reklamlar için izlemedir ("Reklamlar" bölümü).
+Raket sesleri telefonunda üretilir. Titreşim telefonunun titreşim motorunu kullanır. Oyun mikrofon, kamera, konum, rehber, fotoğraf ya da bildirim izni istemez. Reklamlar için izleme ("Reklamlar" bölümü) ve arkadaş sayfasını açtığında Game Center arkadaş listesi ("Game Center" bölümü) için izin isteyebilir.
 
 ## Apple'ın topladığı bilgiler
 
@@ -55,15 +68,15 @@ App Store indirme ve satış istatistiklerini tutar. iPhone ayarlarında "Geliş
 
 ## Çocuklar
 
-Birdie Smash genel kitle içindir, 13 yaş altı çocuklara yönelik değildir. Biz kimseden kişisel veri toplamayız. Reklamlar her yaşa uygun içerikle sınırlıdır.
+Birdie Smash genel kitle içindir, 13 yaş altı çocuklara yönelik değildir. Biz kimseden kişisel veri toplamayız. Çevrim içi oyunda sohbet yoktur; çevrim içi sıralama oyuncuların yazdığı adları göstermez. Reklamlar her yaşa uygun içerikle sınırlıdır.
 
 ## Hakların
 
-Senin hakkında kayıt tutmadığımız için erişebileceğimiz, düzeltebileceğimiz ya da silebileceğimiz bir verin yok. Reklam verileri için Google'ın [myadcenter.google.com](https://myadcenter.google.com) denetimlerini kullan ya da Google'a başvur. İlerlemeni silmek için oyunu ve istersen iCloud verisini sil (iPhone Ayarlar › adın › iCloud › Hesap Saklama Alanını Yönet). Game Center ve App Store verilerin için Apple'a başvur.
+Senin hakkında kayıt tutmadığımız için erişebileceğimiz, düzeltebileceğimiz ya da silebileceğimiz bir verin yok. Çevrim içi sıralama kaydının silinmesi için bize yaz ("Çevrim içi maçlar" bölümü). Reklam verileri için Google'ın [myadcenter.google.com](https://myadcenter.google.com) denetimlerini kullan ya da Google'a başvur. İlerlemeni silmek için oyunu ve istersen iCloud verisini sil (iPhone Ayarlar › adın › iCloud › Hesap Saklama Alanını Yönet). Game Center ve App Store verilerin için Apple'a başvur.
 
 ## Değişiklikler
 
-Oyuna veri toplayan yeni bir özellik gelmeden önce (örneğin çevrim içi maç) bu metin güncellenir, sürüm numarası artar ve App Store gizlilik etiketi buna göre değişir.
+Oyuna veri toplayan yeni bir özellik gelmeden önce bu metin güncellenir, sürüm numarası artar ve App Store gizlilik etiketi buna göre değişir.
 
 ## İletişim
 

@@ -1,15 +1,16 @@
 # Birdie Smash Privacy Policy
 
-Version: 2 · Effective: 7 November 2026
+Version: 3 · Effective: 29 November 2026
 
 Birdie Smash is a badminton game by Murphysoft, an independent developer. This policy describes what the game actually does.
 
 ## In short
 
-- We collect no personal data and receive no data about you. We have no servers.
+- We have no servers of our own and receive no personal data about you.
+- Online matches are optional. They use Apple's Game Center and Unity Gaming Services, which work with an anonymous player ID; the name you type in the game is not sent to them (see "Online matches").
 - No account is needed. You are never asked for a name, e-mail address or phone number.
-- The game shows ads from Google AdMob: a small banner in the menu and, only if you choose, a short video after a match for extra Feathers. Google's ad service processes some device data to deliver these ads (see "Ads").
-- Apple services: the App Store for optional purchases, iCloud for backing up your progress, Game Center for achievements.
+- The game shows ads from Google AdMob: a small banner in the menu, a short video after a match for extra Feathers if you choose it, and after a final or an online match a reward video you can skip. Google's ad service processes some device data to deliver these ads (see "Ads").
+- Apple services: the App Store for optional purchases, iCloud for backing up your progress, Game Center for achievements and matches with friends.
 - There is no analytics or tracking tool of our own.
 
 ## What stays on your device
@@ -33,11 +34,23 @@ You can buy Feather packs in the game. Payment is handled entirely by Apple thro
 
 ## Game Center (optional)
 
-Birdie Smash can use Apple's Game Center for achievements. Signing in is not required. If you sign in, the game reports only the achievements you have unlocked; this goes to Apple, not to us. The game does not read your name, e-mail address or friends list, and it does not store your player ID or send it anywhere else. You can turn Game Center off in iPhone Settings › Game Center.
+Birdie Smash can use Apple's Game Center for achievements and for matches with friends. Signing in is not required. If you sign in, the game reports the achievements you have unlocked to Apple. When you open the friends page, iOS asks whether the game may see your Game Center friends list; if you allow it, the list is shown only on your phone so you can invite a friend, and it is not stored or sent to us. Invitations and the data of a match with a friend (shot positions and score) go through Apple's Game Center. The game does not read your e-mail address and does not send your player ID anywhere else. You can turn Game Center off in iPhone Settings › Game Center.
+
+## Online matches (Unity Gaming Services, optional)
+
+Playing with a room code, finding a ranked opponent and the online ranking use Unity Gaming Services (Unity Technologies). Nothing is sent until you open the online page. Then:
+
+- Unity creates an anonymous player ID for your phone. It is not linked to your name, e-mail address or Apple Account.
+- During an online match, the match data (shot positions and score) passes through Unity's relay servers to your opponent in real time and is not kept.
+- While you search for a ranked opponent, your rating is stored briefly in a waiting room so a player with a similar rating can find you; it is removed when the search ends.
+- After a ranked match, your trophy score is stored on Unity's ranking list with your anonymous player ID and a random name Unity gives you. The name you type in the game is not sent.
+- Like any internet service, Unity's servers see your IP address to connect you.
+
+Unity processes this data under its own [privacy policy](https://unity.com/legal/privacy-policy). If you want your ranking entry removed, write to us with the random name shown next to your score.
 
 ## Ads (Google AdMob)
 
-The game shows a banner ad in the menu and, if you tap "+50% reward · watch an ad" after a match, a short video ad. There are no ads during a match and no ads that open on their own.
+The game shows a banner ad in the menu and, if you tap "+50% reward · watch an ad" after a match, a short video ad. After a final or an online match a reward video is offered automatically: a short screen tells you what you will earn and lets you skip it before the video starts. There are no ads during a match.
 
 To deliver and measure these ads, Google's AdMob service (Google LLC) receives data from your phone: your IP address, device and operating system type, app version, a device advertising identifier only if you allow it (see below), and how you interact with the ads. Google uses this under its own [privacy policy](https://policies.google.com/privacy) and [how Google uses data from apps](https://policies.google.com/technologies/partner-sites). We do not receive this data.
 
@@ -47,7 +60,7 @@ To deliver and measure these ads, Google's AdMob service (Google LLC) receives d
 
 ## Sound, haptics and permissions
 
-Racket sounds are generated on your phone. Haptics use your phone's vibration motor. The game does not ask for microphone, camera, location, contacts, photos or notification permission. The only permission it may ask for is tracking for ads (see "Ads").
+Racket sounds are generated on your phone. Haptics use your phone's vibration motor. The game does not ask for microphone, camera, location, contacts, photos or notification permission. It may ask for tracking for ads (see "Ads") and, when you open the friends page, for your Game Center friends list (see "Game Center").
 
 ## Information Apple collects
 
@@ -55,15 +68,15 @@ The App Store keeps download and sales statistics. If you have turned on "Share 
 
 ## Children
 
-Birdie Smash is for a general audience and is not directed at children under 13. We collect no personal data from anyone. Ads are limited to content suitable for all ages.
+Birdie Smash is for a general audience and is not directed at children under 13. We collect no personal data from anyone. Online play has no chat, and the online ranking shows no names typed by players. Ads are limited to content suitable for all ages.
 
 ## Your rights
 
-We keep no records about you, so there is no data of yours for us to access, correct or delete. For ad data, use Google's controls at [myadcenter.google.com](https://myadcenter.google.com) or contact Google. To remove your progress, delete the game and, if you want, its iCloud data (iPhone Settings › your name › iCloud › Manage Account Storage). For Game Center and App Store data, contact Apple.
+We keep no records about you, so there is no data of yours for us to access, correct or delete. To remove your online ranking entry, write to us (see "Online matches"). For ad data, use Google's controls at [myadcenter.google.com](https://myadcenter.google.com) or contact Google. To remove your progress, delete the game and, if you want, its iCloud data (iPhone Settings › your name › iCloud › Manage Account Storage). For Game Center and App Store data, contact Apple.
 
 ## Changes
 
-Before the game gains any new feature that collects data (for example online matches), this policy will be updated first, its version number will go up and the App Store privacy label will change to match.
+Before the game gains any new feature that collects data, this policy will be updated first, its version number will go up and the App Store privacy label will change to match.
 
 ## Contact
 
