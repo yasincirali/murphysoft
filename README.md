@@ -45,3 +45,11 @@ arama motorları orada arar), `assets/mark.svg` (keskin sekme ikonu), `assets/ap
 saydamsız: iOS kendi yuvarlar), `assets/icon-192.png`, `icon-512.png`, `icon-maskable-512.png` ve `site.webmanifest`
 (Android ana ekranı). 16 ve 32 pikselde harf biraz daha büyük çizilir ki okunur kalsın. Bağlantılar her sayfanın
 başlığında; üretilen sayfalarda `_build.py` şablonundan gelir.
+
+## Relay web uygulaması (2026-12-03)
+
+`relay/` Relay'in Flutter web derlemesidir (kaynak `yasincirali/relay`, `app/`). Elle düzenlenmez; yenilemek için relay
+reposunda `flutter build web --release --base-href /relay/` ve `build/web` içeriğini `canvaskit/` hariç buraya kopyala
+(CanvasKit Google CDN'inden gelir, repo şişmez). Sayfa `noindex`: sitemap'e girmez, ana sayfaya bağlantı yok, mevcut
+sayfalar ve `_build.py` etkilenmez. Uygulama statik; veri için ayrı barınan Relay sunucusuna bağlanır (giriş ekranında
+adres girilir, sunucuda `Relay__Cors__Origins=https://murphysoft.app`).
