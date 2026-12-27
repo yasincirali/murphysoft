@@ -30,7 +30,8 @@ CSS = (ROOT / "assets" / "site.css").read_text(encoding="utf-8").strip()
 # Elle yazılan ama stili site.css'ten gelen sayfalar.
 # index.html listede YOK (2026-11-10): ana sayfa "Swarm" tasarımına geçti, stili kendi içinde;
 # buraya geri eklenirse betik o stili site.css ile ezer.
-EL_SAYFALARI = ["404.html", "birdie-smash/index.html", "coverline/index.html", "pocket-money/index.html"]
+EL_SAYFALARI = ["404.html", "birdie-smash/index.html", "coverline/index.html", "pocket-money/index.html",
+               "tennis-smash/index.html"]
 
 # Logo (2026-11-11, yasin: "Kayan y"): Bricolage 800'ün y harfi, 13 derece kaymış. Harf yola çevrildi ki
 # yazı tipi yüklenmeyen yerde de (sekme ikonu, alt sayfalar) aynı dursun.
@@ -39,7 +40,12 @@ MARKA_SVG = '<svg viewBox="0 0 100 100" aria-hidden="true"><g fill="currentColor
 # Uygulama klasörü -> görünen ad (yasal sayfanın üst şeridinde uygulama sayfasına dönüş).
 # coverline ve pocket-money (2026-11-10): mağazadaki gizlilik bağlantısı GitHub dosyasıydı (Rafım) ya da hiç yoktu
 # (Harçlıklarım, Kids kategorisinde zorunlu); metin buraya taşındı, iletişim support@murphysoft.app oldu.
-UYGULAMA_ADI = {"birdie-smash": "Birdie Smash", "coverline": "Coverline", "pocket-money": "My Pocket Money"}
+UYGULAMA_ADI = {"birdie-smash": "Birdie Smash", "coverline": "Coverline", "pocket-money": "My Pocket Money",
+                "tennis-smash": "Tennis Smash"}
+
+# Henüz duyurulmayan uygulamalar (2026-12-27): sayfaları açılır (App Store iki adresi ister) ama noindex taşır, sitemap'e
+# girmez ve ana sayfadan bağlantı almaz. Oyun yayına çıkınca buradan ve <uygulama>/index.html'deki robots satırından silinir.
+DUYURULMADI = {"tennis-smash"}
 
 
 def satir_ici(s: str) -> str:
@@ -95,6 +101,7 @@ def main() -> None:
         baslik, govde = donustur(md)
         dil = DIL.get(sayfa, "en")
         ad = UYGULAMA_ADI.get(uyg, uyg)
+        robots = '<meta name="robots" content="noindex">\n' if uyg in DUYURULMADI else ""
         cikti = ROOT / uyg / sayfa / "index.html"
         cikti.parent.mkdir(parents=True, exist_ok=True)
         cikti.write_text(f"""<!doctype html>
@@ -104,7 +111,7 @@ def main() -> None:
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
 <meta name="kaynak-sha256" content="{ozet}">
-<link rel="icon" href="/favicon.ico" sizes="48x48">
+{robots}<link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/assets/mark.svg" type="image/svg+xml">
 <link rel="manifest" href="/site.webmanifest">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">

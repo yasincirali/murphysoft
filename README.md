@@ -7,6 +7,7 @@ Stüdyo sitesi (GitHub Pages, `main` kökü, özel alan `CNAME`).
 - Dış kaynak (yazı tipi, betik, analitik) yok.
 - Birdie Smash: `/birdie-smash/` · `/support/` · `/privacy/` · `/destek/` · `/gizlilik/`.
 - Coverline (Rafım) ve My Pocket Money (Harçlıklarım), 2026-11-10: aynı düzen (`/coverline/`, `/pocket-money/`; Harçlıklarım'ın gizlilik metni 6 dilde). Metnin kaynağı artık burası; uygulama repolarındaki `legal/` kopyaları ve mağaza alanları bu adreslere çevrilmeli. İletişim her yerde support@murphysoft.app.
+- Tennis Smash, 2026-12-27: aynı düzen (`/tennis-smash/`, metin Türkçe ve İngilizce). Oyun duyurulana kadar sayfalar `noindex`; ana sayfada ve sitemap'te yok (`_build.py` `DUYURULMADI`). Reklam ya da satın alma açılırsa metin önce güncellenir.
 - `sitemap.xml` `_build.py` her koştuğunda klasörlerden yeniden yazılır; `robots.txt` onu gösterir. Paylaşım görseli `assets/og.png` (1200×630), ana ekran ikonu `assets/apple-touch-icon.png`.
 - Tasarım (2026-11-07): tek stil `assets/site.css` (yön A "Test kaydı"); `_build.py` el yazımı sayfaların (`index.html`, `404.html`, `birdie-smash/index.html`) `<style>` bloğunu da bu dosyadan yeniler. Stil değişince betiği koş.
 - Uygulama ikonları `assets/apps/`: sahnedeki büyük ikon `<ad>-800.webp` (1024'lük asıldan; 380 pt kutuda retina ekranda
