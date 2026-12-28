@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f0eadc" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#17150f" media="(prefers-color-scheme: dark)">
+<meta name="description" content="Tennis Smash: Tek parmakla arcade tenis. Kaydırdığın yön topun yerini, hızın vuruşu seçer. Bir kariyer maçı birkaç dakika sürer.">
+<meta property="og:title" content="Tennis Smash · Murphysoft">
+<meta property="og:description" content="Tek parmakla arcade tenis. Kaydırdığın yön topun yerini, hızın vuruşu seçer. Bir kariyer maçı birkaç dakika sürer.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://murphysoft.app/tennis-smash/tr/">
+<meta property="og:image" content="https://murphysoft.app/assets/og.png">
+<link rel="alternate" hreflang="en" href="https://murphysoft.app/tennis-smash/">
+<link rel="alternate" hreflang="tr" href="https://murphysoft.app/tennis-smash/tr/">
+<link rel="alternate" hreflang="x-default" href="https://murphysoft.app/tennis-smash/">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/assets/mark.svg" type="image/svg+xml">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="canonical" href="https://murphysoft.app/tennis-smash/tr/">
+<link rel="preload" href="/assets/fonts/bricolage-latin.woff2" as="font" type="font/woff2" crossorigin>
+<title>Tennis Smash · Murphysoft</title>
+<style>
+/* Murphysoft alt sayfaları: ürün, yasal metin, destek, 404 (2026-12-29).
+   Önceki "Test defteri" stili (gri-yeşil zemin, mono başlık, mavi bağlantı) ana sayfayla aynı stüdyoya benzemiyordu;
+   burası artık ana sayfanın kemik zemini, mürekkebi, kiremit vurgusu ve Bricolage yazı tipiyle aynı aileden.
+   _build.py bu dosyayı her sayfaya satır içi gömer. Yazı tipi siteden gelir: dış istek yok, gizlilik sayfası okuyanın
+   IP'si kimseye gitmez. Boyutlar rem: tarayıcı/iOS metin büyütmesi tüm sayfayı ölçekler. */
+@font-face{font-family:"Bricolage Grotesque";font-style:normal;font-weight:200 800;font-display:swap;src:url("/assets/fonts/bricolage-latin.woff2") format("woff2")}
+@font-face{font-family:"Bricolage Grotesque";font-style:normal;font-weight:200 800;font-display:swap;src:url("/assets/fonts/bricolage-latin-ext.woff2") format("woff2");
+  unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+:root{
+  --bg:#f0eadc;--ink:#17150f;--ink-2:#45413a;--ink-3:#5f594c;
+  --line:rgba(23,21,15,.16);--chip:rgba(23,21,15,.07);--accent:#b93a0a;
+  --face:"Bricolage Grotesque","Avenir Next","Segoe UI",system-ui,sans-serif;
+  color-scheme:light
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#17150f;--ink:#f0eadc;--ink-2:#cfc8b8;--ink-3:#a39c8b;
+  --line:rgba(240,234,220,.18);--chip:rgba(240,234,220,.08);--accent:#ff9469;color-scheme:dark
+}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.55 var(--face);-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-underline-offset:.18em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:8px}
+.kap{max-width:45rem;margin:0 auto;padding-left:max(1.25rem,env(safe-area-inset-left));padding-right:max(1.25rem,env(safe-area-inset-right))}
+.genis{max-width:66rem}
+
+/* Üst şerit: yazının içindeki y yerinden oynamış durur, ana sayfadaki logonun aynısı. Dokunma alanı en az 44 px. */
+.ust{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 1rem;padding-top:max(.625rem,env(safe-area-inset-top))}
+.marka{display:inline-flex;align-items:center;min-height:44px;color:var(--ink);text-decoration:none;font-weight:800;font-size:1.3rem;letter-spacing:-.03em}
+.marka b{display:inline-block;color:var(--accent);transform:translateY(.14em) rotate(13deg);transform-origin:50% 85%}
+.ust nav{display:flex;margin-right:-.625rem}
+.ust nav a{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;padding:0 .625rem;color:var(--ink);text-decoration:none;font-weight:600;font-size:1rem}
+.ust nav a:hover{color:var(--accent)}
+/* 320 pt'de üç bağlantı logoyla aynı satıra sığmaz; iletişim adresi alt bilgide zaten var. */
+@media (max-width:22rem){.ust nav a[href$="#contact"]{display:none}}
+
+main{padding-block:1.5rem 3.5rem}
+h1,h2{text-wrap:balance}
+h1{font-weight:800;font-size:clamp(2.25rem,1.5rem + 3.6vw,3.75rem);line-height:1;letter-spacing:-.045em;margin:1.5rem 0 1rem;overflow-wrap:break-word}
+.giris{font-size:clamp(1.15rem,1.05rem + .5vw,1.375rem);line-height:1.35;color:var(--ink-2);margin:0;max-width:32em}
+p,ul,ol{margin:.75rem 0}
+.btn{min-height:48px;padding:0 1.375rem;border-radius:999px;font-weight:600;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;background:var(--ink);color:var(--bg)}
+
+/* Ürün sayfası (ör. /birdie-smash/): başlık, gerçek ekranlar, ne yaptığı, durumu, destek ve gizlilik. */
+.urun-bas{display:flex;flex-wrap:wrap;gap:1.25rem 1.5rem;align-items:center;margin-top:1rem}
+.urun-bas>div{flex:1 1 13rem;min-width:0}
+.ikon{flex:none;width:clamp(5.5rem,4rem + 7vw,8.5rem);height:auto;aspect-ratio:1;border-radius:23%;display:block}
+.urun-bas h1{margin:.5rem 0 0}
+.durum{display:inline-block;margin:0;background:var(--chip);padding:.4rem .875rem;border-radius:999px;font-weight:600;font-size:.9375rem;line-height:1.3}
+.urun-bas + .giris{margin-top:1.5rem}
+.eylem{margin:1.25rem 0 0}
+.ekranlar{display:flex;gap:1rem;margin:2rem -1.25rem 0;padding:.375rem 1.25rem;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.ekranlar::-webkit-scrollbar{display:none}
+.ekranlar img{flex:0 0 58vw;width:58vw;max-width:270px;height:auto;aspect-ratio:520/1128;border-radius:1.5rem;background:#0c0c0f;box-shadow:0 0 0 5px #0c0c0f;scroll-snap-align:center}
+.iki h2{font-weight:800;font-size:clamp(1.6rem,1.1rem + 1.8vw,2.4rem);line-height:1.05;letter-spacing:-.035em;margin:2.25rem 0 0}
+.yapar{list-style:none;padding:0;margin:1.25rem 0 0;display:grid;gap:.875rem}
+.iki dl{margin:1.5rem 0 0;display:grid;gap:2px;border-radius:1.125rem;overflow:hidden}
+.iki dl div{display:grid;grid-template-columns:6.5em minmax(0,1fr);gap:.75rem;padding:.8125rem 1rem;background:var(--chip)}
+.iki dt{font-weight:700}
+.iki dd{margin:0}
+.iki dd a{display:inline-block;padding-block:.6875rem;margin-block:-.6875rem;font-weight:700}
+@media (min-width:52rem){
+  .ekranlar{margin-inline:0;padding-inline:.375rem;gap:1.625rem;overflow:visible}
+  .ekranlar img{flex:1 1 0;width:auto;min-width:0;max-width:300px}
+  .iki{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:0 3.5rem;align-items:start}
+  .iki dl{margin-top:2.5rem}
+}
+.satirlar{list-style:none;margin:2.25rem 0 0;padding:0;border-top:1px solid var(--line)}
+.satirlar a{display:flex;align-items:center;justify-content:space-between;gap:.75rem;min-height:3.25rem;border-bottom:1px solid var(--line);color:var(--ink);font-weight:600;text-decoration:none}
+.satirlar a::after{content:"›";color:var(--ink-3);font-size:1.25rem}
+.satirlar a:hover{color:var(--accent)}
+.satirlar .dil{color:var(--ink-3);font-weight:400;font-size:.9375rem;margin-left:auto}
+
+/* Yasal metin sayfaları (_build.py) */
+.metin{overflow-wrap:break-word}
+.metin h1{font-size:clamp(2rem,1.4rem + 2.8vw,3rem);line-height:1.04}
+.metin h2{font-weight:700;font-size:1.3125rem;line-height:1.25;letter-spacing:-.015em;margin:2.25rem 0 .5rem;padding-top:1.5rem;border-top:1px solid var(--line)}
+.metin ul,.metin ol{padding-left:1.25rem}
+.metin li{margin:.375rem 0}
+code{font:.9em ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.surum{color:var(--ink-3);font-size:.9375rem}
+
+footer{border-top:1px solid var(--line);padding-block:.75rem max(1.5rem,env(safe-area-inset-bottom));color:var(--ink-3);font-size:.9375rem}
+footer a{color:inherit;display:inline-flex;align-items:center;min-height:44px}
+</style>
+</head>
+<body>
+<!-- Ana sayfadaki tennis sahnesinden _build.py ile üretildi; elle düzenleme. -->
+<header class="ust kap genis"><a href="/tr/" class="marka" aria-label="Murphysoft ana sayfa">Murph<b>y</b>soft</a><nav aria-label="Site"><a href="/tr/#apps">Uygulamalar</a><a href="/tr/#contact">İletişim</a><a href="/tennis-smash/" lang="en" hreflang="en" aria-label="EN: English">EN</a></nav></header>
+<main class="kap genis">
+<div class="urun-bas"><img class="ikon" src="/assets/apps/tennis-smash-600.webp" alt="" width="600" height="600"><div><p class="durum">Yakında · iPhone ve iPad</p><h1>Tennis Smash</h1></div></div>
+<p class="giris">Tek parmakla arcade tenis. Kaydırdığın yön topun yerini, hızın vuruşu seçer. Bir kariyer maçı birkaç dakika sürer.</p>
+<div class="ekranlar" tabindex="0" role="group" aria-label="Tennis Smash ekranları">
+<img src="/assets/shots/tennis-tr-1.webp" width="520" height="1127" loading="lazy" decoding="async" alt="Toprak kortta Tennis Smash maçı, kortun üstünden">
+<img src="/assets/shots/tennis-tr-2.webp" width="520" height="1127" loading="lazy" decoding="async" alt="Tennis Smash dünya turu: kupalar ve turnuvalar">
+<img src="/assets/shots/tennis-tr-3.webp" width="520" height="1127" loading="lazy" decoding="async" alt="Tennis Smash oyuncu ekranı: forma seçimi">
+</div>
+<div class="iki">
+<div>
+<h2>Tennis Smash nasıl oynanır</h2>
+<ul class="yapar"><li><b>Her vuruş senin.</b> Topspin, düz, slice, kısa top, lob, vole ve smaç. Topunun gittiği yere şans karışmaz.</li><li><b>Tırmanılacak bir dünya turu.</b> Toprak, sert ve çim kortta yedi turnuva, adıyla tanıdığın 21 rakip.</li><li><b>Arkadaşınla canlı maç.</b> Game Center’dan davet et ya da oda kodunu paylaş.</li></ul>
+</div>
+<dl><div><dt>Durum</dt><dd>TestFlight’ta test ediliyor. Sırada App Store yayını var.</dd></div><div><dt>Reklam</dt><dd>Yok. Uygulama içi satın alma da yok.</dd></div><div><dt>Dil</dt><dd>Türkçe ve İngilizce</dd></div></dl>
+</div>
+<ul class="satirlar">
+<li><a href="/tennis-smash/destek/">Destek</a></li>
+<li><a href="/tennis-smash/gizlilik/">Gizlilik Politikası</a></li>
+<li><a href="/tennis-smash/support/" lang="en">Support<span class="dil">English</span></a></li>
+<li><a href="/tennis-smash/privacy/" lang="en">Privacy Policy<span class="dil">English</span></a></li>
+</ul>
+</main>
+<footer class="kap genis">© 2026 Murphysoft · <a href="mailto:support@murphysoft.app">support@murphysoft.app</a></footer>
+</body>
+</html>

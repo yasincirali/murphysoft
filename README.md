@@ -7,11 +7,13 @@ Stüdyo sitesi (GitHub Pages, `main` kökü, özel alan `CNAME`).
 - Dış kaynak (yazı tipi, betik, analitik) yok.
 - Birdie Smash: `/birdie-smash/` · `/support/` · `/privacy/` · `/destek/` · `/gizlilik/`.
 - Coverline (Rafım) ve My Pocket Money (Harçlıklarım), 2026-11-10: aynı düzen (`/coverline/`, `/pocket-money/`; Harçlıklarım'ın gizlilik metni 6 dilde). Metnin kaynağı artık burası; uygulama repolarındaki `legal/` kopyaları ve mağaza alanları bu adreslere çevrilmeli. İletişim her yerde support@murphysoft.app.
-- Tennis Smash, 2026-12-27: aynı düzen (`/tennis-smash/`, metin Türkçe ve İngilizce). Oyun duyurulana kadar sayfalar `noindex`; ana sayfada ve sitemap'te yok (`_build.py` `DUYURULMADI`). Reklam ya da satın alma açılırsa metin önce güncellenir.
+- Tennis Smash, 2026-12-27: aynı düzen (`/tennis-smash/`). 2026-12-29'da ana sayfaya girdi ve `noindex` kalktı. Reklam ya da satın alma açılırsa metin önce güncellenir.
+- Padel Smash, 2026-12-29: `/padel-smash/`, metin oyunun kodundan yazıldı (çevrimiçi özellik, hesap, reklam, satın alma yok; kayıt yalnız cihazda). Bunlardan biri değişirse önce `legal/padel-smash/` güncellenir.
+- Henüz duyurulmayan uygulama `_build.py` `DUYURULMADI` kümesine yazılır: sayfası açılır ama `noindex` taşır ve sitemap'e girmez.
 - `sitemap.xml` `_build.py` her koştuğunda klasörlerden yeniden yazılır; `robots.txt` onu gösterir. Paylaşım görseli `assets/og.png` (1200×630), ana ekran ikonu `assets/apple-touch-icon.png`.
 - Tasarım (2026-11-07): tek stil `assets/site.css` (yön A "Test kaydı"); `_build.py` el yazımı sayfaların (`index.html`, `404.html`, `birdie-smash/index.html`) `<style>` bloğunu da bu dosyadan yeniler. Stil değişince betiği koş.
 - Uygulama ikonları `assets/apps/`: sahnedeki büyük ikon `<ad>-800.webp` (1024'lük asıldan; 380 pt kutuda retina ekranda
-  keskin kalsın diye, yasin 2026-11-11: "websitesi bizim tezgâhımız"), küçük kullanımlar için `<ad>.png` 192 px. Kepler Drift'in ikonu yokken kodla çizilmiş yer tutucu `kepler-drift.svg`.
+  keskin kalsın diye, yasin 2026-11-11: "websitesi bizim tezgâhımız"), küçük kullanımlar için `<ad>.png` 192 px, karşılamanın alt şeridi için `<ad>-84.webp`. Telefon için bir de `<ad>-600.webp` vardır (`srcset`).
 - Ana sayfa (2026-11-10, "Swarm"): `index.html` kendi stilini ve betiğini taşır; `_build.py` ona dokunmaz. Bir nokta sürüsü açılışta adı, kaydırdıkça sırayla her uygulamanın ikonunu (`assets/apps/`'tan okunur) oluşturur. Betik yoksa ya da "hareketi azalt" açıksa sürü kapanır, sayfa düz liste olarak gelir. Uygulama eklemek: `.panel` + durum panosu satırı + alt şerit düğmesi, üçü birden.
 - Yazı tipi Urbanist (SIL OFL 1.1) `assets/fonts/urbanist-latin.woff2` olarak siteden sunulur; "dış kaynak yok" kuralı sürer. Alt sayfalar (`birdie-smash/`, `404.html`) hâlâ `site.css` ("Test defteri") stilinde.
 - Mobil akıcılık (2026-11-10): hareket süreleri ve eğrileri Astryx tasarım sisteminin (Meta, MIT) varsayılan temposundan alındı; kütüphanenin kendisi (React + StyleX) siteye girmedi, "dış kaynak yok" ve tek dosya kuralı sürüyor. Yükseklikler `svh` (adres çubuğu), dokunmatik ekranda kaydırma uygulamanın üstünde durur (scroll-snap proximity), parmak sürüyü dağıtmaz (yalnız dokunuş), adres çubuğu resize'ı sürüyü yeniden kurmaz, sürü durunca çizim durur (pil).
@@ -54,3 +56,20 @@ reposunda `flutter build web --release --base-href /relay/` ve `build/web` içer
 (CanvasKit Google CDN'inden gelir, repo şişmez). Sayfa `noindex`: sitemap'e girmez, ana sayfaya bağlantı yok, mevcut
 sayfalar ve `_build.py` etkilenmez. Uygulama statik; veri için ayrı barınan Relay sunucusuna bağlanır (giriş ekranında
 adres girilir, sunucuda `Relay__Cors__Origins=https://murphysoft.app`).
+
+## Yedi uygulama ve ürün sayfaları (2026-12-29)
+
+yasin 2026-12-28: "tennis smash ve padeli murphysoft'a eklememiz lazım, revize edelim murphysoft sitemizi".
+
+- **Sıra ve renk:** Sandık kiremit turuncusu, Birdie Smash mavi (App Store'daki yeni ikonuyla aynı), Tennis Smash toprak kort,
+  Padel Smash cam yeşili-mavisi, Harçlıklarım mor, Rafım yeşil, Kepler gece. Beyaz yazı her zeminde en az 4,5:1.
+- **Oyuncaklar:** Tennis'te dokununca servis atılır, sayı 15–0, 30–0, 40–0 diye ilerler; Padel'de top camdan döner.
+- **Ürün sayfaları üretilir:** `/<uygulama>/` İngilizce, `/<uygulama>/tr/` Türkçe. `_build.py` `urun_sayfalari()` metni, ekranları
+  ve durumu ana sayfadaki sahneden okur; ayrı metin tutulmaz. Yeni uygulama: sahne + `TR` çiftleri + `UYGULAMA_ADI` + `URUNLER`
+  + `legal/<uygulama>/`. Yayına çıkan uygulamanın kimliği `APP_STORE_ID`'ye yazılır (Safari'nin mağaza şeridi).
+- **Alt sayfaların görünümü:** `assets/site.css` ana sayfanın kemik zemini, mürekkebi ve Bricolage'ıyla; koyu görünümü de var.
+  Yukarıdaki "Test defteri" ve `MARKA_SVG` notları tarihseldir.
+- **Akıcılık:** kaydırırken yerleşim ölçülmez (yerler boyut değişince bir kez ölçülür), görünmeyen sahnede yıldız ve katman
+  çalışmaz, telefonda ekrana yayılan karışım katmanı yok. Gizli başlangıçlar `.js` sınıfına bağlı: betik çalışmazsa sayfa dolu gelir.
+- **Ekranların kaynağı:** Tennis ve Padel, repolarındaki `ekran-sonuc` dalından (28 Aralık 2026 birleştirmeleri); Birdie, mağaza
+  görsellerinin içindeki gerçek ekran. Padel'in arayüzü yalnız Türkçe olduğundan iki dilde aynı ekranlar durur.
