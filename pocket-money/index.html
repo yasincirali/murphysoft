@@ -42,6 +42,8 @@
   --line:rgba(240,234,220,.18);--chip:rgba(240,234,220,.08);--accent:#ff9469;color-scheme:dark
 }}
 *{box-sizing:border-box}
+/* Ana sayfadaki ikon, ürün sayfasına geçerken yerine süzülür (destekleyen tarayıcıda). */
+@media (prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.55 var(--face);-webkit-font-smoothing:antialiased}
 a{color:var(--accent);text-underline-offset:.18em;text-decoration-thickness:1px}
@@ -111,15 +113,15 @@ footer a{color:inherit;display:inline-flex;align-items:center;min-height:44px}
 </style>
 </head>
 <body>
-<!-- Ana sayfadaki harclik sahnesinden _build.py ile üretildi; elle düzenleme. -->
+<!-- _uygulamalar/uygulamalar.json kaynağından _build.py ile üretildi; elle düzenleme. -->
 <header class="ust kap genis"><a href="/" class="marka" aria-label="Murphysoft home">Murph<b>y</b>soft</a><nav aria-label="Site"><a href="/#apps">Apps</a><a href="/#contact">Contact</a><a href="/pocket-money/tr/" lang="tr" hreflang="tr" aria-label="TR: Türkçe">TR</a></nav></header>
 <main class="kap genis">
-<div class="urun-bas"><img class="ikon" src="/assets/apps/harcliklarim-600.webp" alt="" width="600" height="600"><div><p class="durum">In development · iPhone</p><h1>My Pocket Money</h1></div></div>
+<div class="urun-bas"><img class="ikon" src="/assets/apps/harcliklarim-600.webp" alt="" width="600" height="600" style="view-transition-name:ik-harclik"><div><p class="durum">In development · iPhone</p><h1>My Pocket Money</h1></div></div>
 <p class="giris">A piggy bank for kids aged 7 to 15. Four characters grow with their savings. No ads, no tracking.</p>
 <div class="ekranlar" tabindex="0" role="group" aria-label="My Pocket Money screens">
-<img src="/assets/shots/pocket-en-1.webp" width="520" height="1130" loading="lazy" decoding="async" alt="My Pocket Money camp screen with three characters around a fire">
-<img src="/assets/shots/pocket-en-2.webp" width="520" height="1130" loading="lazy" decoding="async" alt="My Pocket Money character screen for Tortu, who keeps gold">
-<img src="/assets/shots/pocket-en-3.webp" width="520" height="1130" loading="lazy" decoding="async" alt="My Pocket Money lesson with one question about saving">
+<img src="/assets/shots/pocket-en-1.webp" width="520" height="1127" loading="lazy" decoding="async" alt="My Pocket Money camp screen with three characters around a fire">
+<img src="/assets/shots/pocket-en-2.webp" width="520" height="1127" loading="lazy" decoding="async" alt="My Pocket Money character screen for Tortu, who keeps gold">
+<img src="/assets/shots/pocket-en-3.webp" width="520" height="1127" loading="lazy" decoding="async" alt="My Pocket Money lesson with one question about saving">
 </div>
 <div class="iki">
 <div>

@@ -1,0 +1,765 @@
+[
+ {
+  "kimlik": "sandik",
+  "klasor": "",
+  "ikon": "sandik",
+  "tur": "uyg",
+  "vitrin": true,
+  "renk": "#ad590c",
+  "magaza": [
+   [
+    "App Store",
+    "https://apps.apple.com/tr/app/id6786837699"
+   ],
+   [
+    "Google Play",
+    "https://play.google.com/store/apps/details?id=com.sandik.app"
+   ]
+  ],
+  "en": {
+   "ad": "Sandık",
+   "durum": "Live · iPhone and Android",
+   "tanim": "Your whole portfolio on one screen. Stocks, funds, gold and currencies in Türkiye, measured against inflation.",
+   "nasil": "What Sandık does",
+   "dokun": "Sandık icon",
+   "ekranlar": [
+    [
+     "/assets/shots/sandik-1.webp",
+     "Sandık portfolio screen with the distribution ring"
+    ],
+    [
+     "/assets/shots/sandik-2.webp",
+     "Sandık performance screen with a one-year return chart"
+    ],
+    [
+     "/assets/shots/sandik-3.webp",
+     "Sandık candlestick chart for a stock"
+    ]
+   ],
+   "yapar": [
+    [
+     "One total for everything.",
+     "Stocks, funds, gold, currencies and crypto add up to a single number, updated with live prices."
+    ],
+    [
+     "Return you can trust.",
+     "See what your money earned over any period, next to inflation."
+    ],
+    [
+     "Charts, alarms, a watchlist.",
+     "Candlestick charts, price alarms and a list for what you don’t own yet."
+    ]
+   ],
+   "tablo": [
+    [
+     "Status",
+     "Live on the <a href=\"https://apps.apple.com/tr/app/id6786837699\">App Store</a> and <a href=\"https://play.google.com/store/apps/details?id=com.sandik.app\">Google Play</a>"
+    ],
+    [
+     "Price",
+     "Free. Premium is optional."
+    ],
+    [
+     "Language",
+     "Turkish and English"
+    ]
+   ]
+  },
+  "tr": {
+   "ad": "Sandık",
+   "durum": "Yayında · iPhone ve Android",
+   "tanim": "Bütün portföyün tek ekranda. Hisse, fon, altın ve döviz; enflasyona karşı ölçülür.",
+   "nasil": "Sandık ne yapar",
+   "dokun": "Sandık ikonu",
+   "ekranlar": [
+    [
+     "/assets/shots/sandik-1.webp",
+     "Sandık portföy ekranı ve dağılım halkası"
+    ],
+    [
+     "/assets/shots/sandik-2.webp",
+     "Sandık performans ekranı ve bir yıllık getiri grafiği"
+    ],
+    [
+     "/assets/shots/sandik-3.webp",
+     "Sandık’ta bir hissenin mum grafiği"
+    ]
+   ],
+   "yapar": [
+    [
+     "Her şey tek toplamda.",
+     "Hisse, fon, altın, döviz ve kripto canlı fiyatlarla tek bir sayıda toplanır."
+    ],
+    [
+     "Güvenebileceğin getiri.",
+     "Paranın istediğin dönemde ne kazandırdığını enflasyonun yanında görürsün."
+    ],
+    [
+     "Grafik, alarm, takip listesi.",
+     "Mum grafikler, fiyat alarmları ve henüz almadıkların için bir liste."
+    ]
+   ],
+   "tablo": [
+    [
+     "Durum",
+     "<a href=\"https://apps.apple.com/tr/app/id6786837699\">App Store</a> ve <a href=\"https://play.google.com/store/apps/details?id=com.sandik.app\">Google Play</a>’de yayında"
+    ],
+    [
+     "Fiyat",
+     "Ücretsiz. Premium isteğe bağlı."
+    ],
+    [
+     "Dil",
+     "Türkçe ve İngilizce"
+    ]
+   ]
+  }
+ },
+ {
+  "kimlik": "birdie",
+  "klasor": "birdie-smash",
+  "ikon": "birdie-smash",
+  "tur": "oyun",
+  "vitrin": true,
+  "renk": "#2257bd",
+  "magaza": [
+   [
+    "App Store",
+    "https://apps.apple.com/tr/app/birdie-smash/id6824684283"
+   ]
+  ],
+  "en": {
+   "ad": "Birdie Smash",
+   "durum": "Live · iPhone and iPad",
+   "tanim": "Arcade badminton. Swipe to hit, time your smash and climb the career. No account needed.",
+   "nasil": "How Birdie Smash plays",
+   "dokun": "Birdie Smash icon: tap to hit the shuttle",
+   "ekranlar": [
+    [
+     "/assets/shots/birdie-en-1.webp",
+     "Birdie Smash match: a long rally in a full hall"
+    ],
+    [
+     "/assets/shots/birdie-en-2.webp",
+     "Birdie Smash career: the Tokyo stop of the Asia Tour"
+    ],
+    [
+     "/assets/shots/birdie-en-3.webp",
+     "Birdie Smash workshop: racket weight, balance and tension"
+    ]
+   ],
+   "yapar": [
+    [
+     "Swipe to hit.",
+     "Jump, time the smash and win the point. The racket sounds different with every shot."
+    ],
+    [
+     "A career to climb.",
+     "Eight tours and 48 matches, and you can play all of them offline."
+    ],
+    [
+     "Your racket, your rivals.",
+     "Tune the racket and strings, then meet a friend online with a room code."
+    ]
+   ],
+   "tablo": [
+    [
+     "Status",
+     "Live on the <a href=\"https://apps.apple.com/tr/app/birdie-smash/id6824684283\">App Store</a>"
+    ],
+    [
+     "Price",
+     "Free. Purchases are optional, and no ad interrupts a match."
+    ],
+    [
+     "Account",
+     "None. Only online matches need the internet."
+    ]
+   ]
+  },
+  "tr": {
+   "ad": "Birdie Smash",
+   "durum": "Yayında · iPhone ve iPad",
+   "tanim": "Arcade badminton. Kaydırarak vur, smacı zamanla, kariyerde yüksel. Hesap gerekmez.",
+   "nasil": "Birdie Smash nasıl oynanır",
+   "dokun": "Birdie Smash ikonu: dokun, topa vur",
+   "ekranlar": [
+    [
+     "/assets/shots/birdie-tr-1.webp",
+     "Birdie Smash maçı: dolu salonda uzun ralli"
+    ],
+    [
+     "/assets/shots/birdie-tr-2.webp",
+     "Birdie Smash kariyeri: Asya Turu, Tokyo durağı"
+    ],
+    [
+     "/assets/shots/birdie-tr-3.webp",
+     "Birdie Smash atölyesi: raketin ağırlığı, dengesi ve gerginliği"
+    ]
+   ],
+   "yapar": [
+    [
+     "Kaydır ve vur.",
+     "Zıpla, smacı zamanla, sayıyı al. Raketin sesi her vuruşta değişir."
+    ],
+    [
+     "Tırmanılacak bir kariyer.",
+     "Sekiz tur ve 48 maç, hepsi internetsiz de oynanır."
+    ],
+    [
+     "Senin raketin, senin rakibin.",
+     "Raketi ve telleri ayarla, sonra arkadaşınla oda koduyla çevrimiçi karşılaş."
+    ]
+   ],
+   "tablo": [
+    [
+     "Durum",
+     "<a href=\"https://apps.apple.com/tr/app/birdie-smash/id6824684283\">App Store</a>’da yayında"
+    ],
+    [
+     "Fiyat",
+     "Ücretsiz. Satın alma isteğe bağlı, maç ortasında reklam çıkmaz."
+    ],
+    [
+     "Hesap",
+     "Yok. İnternet yalnız çevrimiçi maçta gerekir."
+    ]
+   ]
+  }
+ },
+ {
+  "kimlik": "tennis",
+  "klasor": "tennis-smash",
+  "ikon": "tennis-smash",
+  "tur": "oyun",
+  "vitrin": false,
+  "renk": "#b23a26",
+  "magaza": [],
+  "en": {
+   "ad": "Tennis Smash",
+   "durum": "Coming soon · iPhone and iPad",
+   "tanim": "Arcade tennis with one thumb. Your swipe picks the direction, its speed picks the shot. A career match takes a few minutes.",
+   "nasil": "How Tennis Smash plays",
+   "dokun": "Tennis Smash icon: tap to serve",
+   "ekranlar": [
+    [
+     "/assets/shots/tennis-en-1.webp",
+     "Tennis Smash match on clay, seen from above the court"
+    ],
+    [
+     "/assets/shots/tennis-en-2.webp",
+     "Tennis Smash world tour with trophies and tournaments"
+    ],
+    [
+     "/assets/shots/tennis-en-3.webp",
+     "Tennis Smash player screen: choosing a shirt"
+    ]
+   ],
+   "yapar": [
+    [
+     "Every shot is yours.",
+     "Topspin, flat, slice, drop shot, lob, volley and smash. No luck is added to where your ball goes."
+    ],
+    [
+     "A world tour to climb.",
+     "Seven tournaments on clay, hard court and grass, with 21 named rivals."
+    ],
+    [
+     "Live matches with friends.",
+     "Invite a friend through Game Center or share a room code."
+    ]
+   ],
+   "tablo": [
+    [
+     "Status",
+     "In testing on TestFlight. The App Store release is next."
+    ],
+    [
+     "Ads",
+     "None, and no in-app purchases"
+    ],
+    [
+     "Language",
+     "Turkish and English"
+    ]
+   ]
+  },
+  "tr": {
+   "ad": "Tennis Smash",
+   "durum": "Yakında · iPhone ve iPad",
+   "tanim": "Tek parmakla arcade tenis. Kaydırdığın yön topun yerini, hızın vuruşu seçer. Bir kariyer maçı birkaç dakika sürer.",
+   "nasil": "Tennis Smash nasıl oynanır",
+   "dokun": "Tennis Smash ikonu: dokun, servis at",
+   "ekranlar": [
+    [
+     "/assets/shots/tennis-tr-1.webp",
+     "Toprak kortta Tennis Smash maçı, kortun üstünden"
+    ],
+    [
+     "/assets/shots/tennis-tr-2.webp",
+     "Tennis Smash dünya turu: kupalar ve turnuvalar"
+    ],
+    [
+     "/assets/shots/tennis-tr-3.webp",
+     "Tennis Smash oyuncu ekranı: forma seçimi"
+    ]
+   ],
+   "yapar": [
+    [
+     "Her vuruş senin.",
+     "Topspin, düz, slice, kısa top, lob, vole ve smaç. Topunun gittiği yere şans karışmaz."
+    ],
+    [
+     "Tırmanılacak bir dünya turu.",
+     "Toprak, sert ve çim kortta yedi turnuva, adıyla tanıdığın 21 rakip."
+    ],
+    [
+     "Arkadaşınla canlı maç.",
+     "Game Center’dan davet et ya da oda kodunu paylaş."
+    ]
+   ],
+   "tablo": [
+    [
+     "Durum",
+     "TestFlight’ta test ediliyor. Sırada App Store yayını var."
+    ],
+    [
+     "Reklam",
+     "Yok. Uygulama içi satın alma da yok."
+    ],
+    [
+     "Dil",
+     "Türkçe ve İngilizce"
+    ]
+   ]
+  }
+ },
+ {
+  "kimlik": "padel",
+  "klasor": "padel-smash",
+  "ikon": "padel-smash",
+  "tur": "oyun",
+  "vitrin": false,
+  "renk": "#0a6c87",
+  "magaza": [],
+  "en": {
+   "ad": "Padel Smash",
+   "durum": "In development · iPhone and iPad",
+   "tanim": "Doubles padel with one finger. Your partner covers the other side, and a ball off the glass is still in play.",
+   "nasil": "How Padel Smash plays",
+   "dokun": "Padel Smash icon: tap to play the ball off the glass",
+   "ekranlar": [
+    [
+     "/assets/shots/padel-1.webp",
+     "Padel Smash match: four players on a blue court between glass walls"
+    ],
+    [
+     "/assets/shots/padel-2.webp",
+     "Padel Smash career with its seven steps"
+    ],
+    [
+     "/assets/shots/padel-3.webp",
+     "Padel Smash character screen: choosing a shirt"
+    ]
+   ],
+   "yapar": [
+    [
+     "Six gestures, one finger.",
+     "Tap, swipe, flick, slow swipe, pull back or draw an arc. Where you stand turns it into a lob, a bandeja or a smash."
+    ],
+    [
+     "As much help as you want.",
+     "Three levels, from Assisted to Pro. On Assisted the timing ring is wide and there are no bad hits."
+    ],
+    [
+     "Seven steps to the final.",
+     "From the neighbourhood court to the Grand Final, on five courts and against 21 rival pairs."
+    ]
+   ],
+   "tablo": [
+    [
+     "Status",
+     "In development, in testing on TestFlight"
+    ],
+    [
+     "Account",
+     "None. Everything stays on the device."
+    ],
+    [
+     "Language",
+     "Turkish for now"
+    ]
+   ]
+  },
+  "tr": {
+   "ad": "Padel Smash",
+   "durum": "Geliştiriliyor · iPhone ve iPad",
+   "tanim": "Tek parmakla çiftler padeli. Kortun öbür yanı eşinde, camdan dönen top hâlâ oyunda.",
+   "nasil": "Padel Smash nasıl oynanır",
+   "dokun": "Padel Smash ikonu: dokun, topu camdan oyna",
+   "ekranlar": [
+    [
+     "/assets/shots/padel-1.webp",
+     "Padel Smash maçı: cam duvarlı mavi kortta dört oyuncu"
+    ],
+    [
+     "/assets/shots/padel-2.webp",
+     "Padel Smash kariyeri, yedi basamağıyla"
+    ],
+    [
+     "/assets/shots/padel-3.webp",
+     "Padel Smash karakter ekranı: forma seçimi"
+    ]
+   ],
+   "yapar": [
+    [
+     "Tek parmak, altı hareket.",
+     "Dokun, kaydır, hızlı fiske at, yavaş kaydır, aşağı çek ya da yay çiz. Bulunduğun yer onu lob, bandeja ya da smaç yapar."
+    ],
+    [
+     "İstediğin kadar yardım.",
+     "Yardımlı’dan Pro’ya üç düzey. Yardımlı’da zamanlama halkası geniştir, kötü vuruş olmaz."
+    ],
+    [
+     "Finale yedi basamak.",
+     "Mahalle kortundan Büyük final’e; beş kort ve 21 rakip çift."
+    ]
+   ],
+   "tablo": [
+    [
+     "Durum",
+     "Geliştiriliyor, TestFlight’ta test ediliyor"
+    ],
+    [
+     "Hesap",
+     "Yok. Her şey cihazda kalır."
+    ],
+    [
+     "Dil",
+     "Türkçe"
+    ]
+   ]
+  }
+ },
+ {
+  "kimlik": "harclik",
+  "klasor": "pocket-money",
+  "ikon": "harcliklarim",
+  "tur": "uyg",
+  "vitrin": false,
+  "renk": "#673cd2",
+  "magaza": [],
+  "en": {
+   "ad": "My Pocket Money",
+   "durum": "In development · iPhone",
+   "tanim": "A piggy bank for kids aged 7 to 15. Four characters grow with their savings. No ads, no tracking.",
+   "nasil": "What My Pocket Money does",
+   "dokun": "My Pocket Money icon: tap to drop a coin in",
+   "ekranlar": [
+    [
+     "/assets/shots/pocket-en-1.webp",
+     "My Pocket Money camp screen with three characters around a fire"
+    ],
+    [
+     "/assets/shots/pocket-en-2.webp",
+     "My Pocket Money character screen for Tortu, who keeps gold"
+    ],
+    [
+     "/assets/shots/pocket-en-3.webp",
+     "My Pocket Money lesson with one question about saving"
+    ]
+   ],
+   "yapar": [
+    [
+     "Savings with a face.",
+     "Each character keeps one kind of saving: gold, euros, cash. Feed one to save."
+    ],
+    [
+     "Two numbers, no charts.",
+     "A child sees the total and how much it changed. Nothing else."
+    ],
+    [
+     "Short lessons.",
+     "Small ideas about saving, each with a single question."
+    ]
+   ],
+   "tablo": [
+    [
+     "Status",
+     "In development, in testing on TestFlight"
+    ],
+    [
+     "Ages",
+     "7 to 15"
+    ],
+    [
+     "Privacy",
+     "No ads, no tracking. Data stays on the device."
+    ]
+   ]
+  },
+  "tr": {
+   "ad": "Harçlıklarım",
+   "durum": "Geliştiriliyor · iPhone",
+   "tanim": "7–15 yaş çocuklar için kumbara. Dört karakter birikimle birlikte büyür. Reklam yok, takip yok.",
+   "nasil": "Harçlıklarım ne yapar",
+   "dokun": "Harçlıklarım ikonu: dokun, kumbaraya para at",
+   "ekranlar": [
+    [
+     "/assets/shots/pocket-tr-1.webp",
+     "Harçlıklarım kamp ekranı: ateşin çevresinde üç karakter"
+    ],
+    [
+     "/assets/shots/pocket-tr-2.webp",
+     "Harçlıklarım karakter ekranı: altını tutan Tortu"
+    ],
+    [
+     "/assets/shots/pocket-tr-3.webp",
+     "Harçlıklarım dersi: birikim üzerine tek soru"
+    ]
+   ],
+   "yapar": [
+    [
+     "Yüzü olan birikim.",
+     "Her karakter bir birikim türünü tutar: altın, euro, nakit. Biriktirmek için karakteri beslersin."
+    ],
+    [
+     "İki sayı, grafik yok.",
+     "Çocuk toplamı ve ne kadar değiştiğini görür. Başka bir şey yok."
+    ],
+    [
+     "Kısa dersler.",
+     "Birikim üzerine küçük fikirler, her birinde tek soru."
+    ]
+   ],
+   "tablo": [
+    [
+     "Durum",
+     "Geliştiriliyor, TestFlight’ta test ediliyor"
+    ],
+    [
+     "Yaş",
+     "7–15"
+    ],
+    [
+     "Gizlilik",
+     "Reklam yok, takip yok. Veri cihazda kalır."
+    ]
+   ]
+  }
+ },
+ {
+  "kimlik": "rafim",
+  "klasor": "coverline",
+  "ikon": "coverline",
+  "tur": "uyg",
+  "vitrin": false,
+  "renk": "#0d6650",
+  "magaza": [],
+  "en": {
+   "ad": "Coverline",
+   "durum": "In development · iPhone",
+   "tanim": "Receipts and warranties in one place. See which of your rights still apply today.",
+   "nasil": "What Coverline does",
+   "dokun": "Coverline icon",
+   "ekranlar": [
+    [
+     "/assets/shots/coverline-en-1.webp",
+     "Coverline shelf screen with products and days left"
+    ],
+    [
+     "/assets/shots/coverline-en-2.webp",
+     "Coverline rights screen for a pair of headphones"
+    ],
+    [
+     "/assets/shots/coverline-en-3.webp",
+     "Coverline problem screen with a recommended next step"
+    ]
+   ],
+   "yapar": [
+    [
+     "A shelf for your things.",
+     "Add a product with its receipt and photo. It sits on a shelf you can browse."
+    ],
+    [
+     "Rights that still apply.",
+     "Return window, legal right and warranty, counted from the purchase date and country."
+    ],
+    [
+     "A next step when it breaks.",
+     "Say what went wrong and get one suggested way forward. It is not legal advice."
+    ]
+   ],
+   "tablo": [
+    [
+     "Status",
+     "In development, in testing on TestFlight"
+    ],
+    [
+     "Account",
+     "None. Everything stays on the device."
+    ],
+    [
+     "Name in Türkiye",
+     "Rafım"
+    ]
+   ]
+  },
+  "tr": {
+   "ad": "Rafım",
+   "durum": "Geliştiriliyor · iPhone",
+   "tanim": "Fişler ve garantiler tek yerde. Hangi hakkının bugün hâlâ geçerli olduğunu gör.",
+   "nasil": "Rafım ne yapar",
+   "dokun": "Rafım ikonu",
+   "ekranlar": [
+    [
+     "/assets/shots/coverline-tr-1.webp",
+     "Rafım raf ekranı: ürünler ve kalan günler"
+    ],
+    [
+     "/assets/shots/coverline-tr-2.webp",
+     "Rafım haklar ekranı: bir kulaklık için"
+    ],
+    [
+     "/assets/shots/coverline-tr-3.webp",
+     "Rafım sorun ekranı: önerilen sıradaki adım"
+    ]
+   ],
+   "yapar": [
+    [
+     "Eşyaların için bir raf.",
+     "Ürünü fişi ve fotoğrafıyla ekle. Gezebildiğin bir rafta durur."
+    ],
+    [
+     "Hâlâ geçerli haklar.",
+     "İade süresi, yasal hak ve garanti; alış tarihine ve ülkeye göre hesaplanır."
+    ],
+    [
+     "Bozulunca sıradaki adım.",
+     "Ne olduğunu söyle, tek bir yol önerisi al. Hukuki tavsiye değildir."
+    ]
+   ],
+   "tablo": [
+    [
+     "Durum",
+     "Geliştiriliyor, TestFlight’ta test ediliyor"
+    ],
+    [
+     "Hesap",
+     "Yok. Her şey cihazda kalır."
+    ],
+    [
+     "Yurt dışındaki adı",
+     "Coverline"
+    ]
+   ]
+  }
+ },
+ {
+  "kimlik": "kepler", "kadraj": "alt",
+  "klasor": "",
+  "ikon": "kepler-drift",
+  "tur": "oyun",
+  "vitrin": false,
+  "renk": "#0a0f2c",
+  "magaza": [],
+  "en": {
+   "ad": "Kepler Drift",
+   "durum": "In development · iPhone",
+   "tanim": "One-finger orbit arcade. Hold to circle a planet, let go to launch, land softly.",
+   "nasil": "How Kepler Drift plays",
+   "dokun": "Kepler Drift icon: hold to orbit, release to launch",
+   "ekranlar": [
+    [
+     "/assets/shots/kepler-1.webp",
+     "Kepler Drift prototype: the probe near Earth on the way to Mars"
+    ],
+    [
+     "/assets/shots/kepler-2.webp",
+     "Kepler Drift prototype: the probe orbiting Earth and braking"
+    ],
+    [
+     "/assets/shots/kepler-3.webp",
+     "Kepler Drift prototype: the probe leaving orbit"
+    ]
+   ],
+   "yapar": [
+    [
+     "Hold to orbit.",
+     "The probe locks onto the nearest planet and circles it. Let go and it leaves on a straight line."
+    ],
+    [
+     "Tap to burn.",
+     "A little fuel corrects the course in flight."
+    ],
+    [
+     "Arrive slowly.",
+     "Reach the target under the speed limit. Extra orbits are your brakes."
+    ]
+   ],
+   "tablo": [
+    [
+     "Status",
+     "Early build. These screens come from the playable prototype."
+    ],
+    [
+     "Missions",
+     "Each solar system is a chapter of 12 missions."
+    ],
+    [
+     "Platform",
+     "iPhone first"
+    ]
+   ]
+  },
+  "tr": {
+   "ad": "Kepler Drift",
+   "durum": "Geliştiriliyor · iPhone",
+   "tanim": "Tek parmakla yörünge oyunu. Basılı tut, gezegenin çevresinde dön; bırak, fırla; yumuşak in.",
+   "nasil": "Kepler Drift nasıl oynanır",
+   "dokun": "Kepler Drift ikonu: basılı tut, yörüngede dön; bırak, fırlat",
+   "ekranlar": [
+    [
+     "/assets/shots/kepler-1.webp",
+     "Kepler Drift prototipi: Mars yolunda, Dünya’nın yanında sonda"
+    ],
+    [
+     "/assets/shots/kepler-2.webp",
+     "Kepler Drift prototipi: sonda Dünya yörüngesinde fren yapıyor"
+    ],
+    [
+     "/assets/shots/kepler-3.webp",
+     "Kepler Drift prototipi: sonda yörüngeden ayrılıyor"
+    ]
+   ],
+   "yapar": [
+    [
+     "Basılı tut, yörüngeye gir.",
+     "Sonda en yakın gezegene kilitlenip çevresinde döner. Bırakınca düz bir çizgide ayrılır."
+    ],
+    [
+     "Dokun, yakıt yak.",
+     "Biraz yakıt uçuş sırasında rotayı düzeltir."
+    ],
+    [
+     "Yavaş var.",
+     "Hedefe hız sınırının altında ulaş. Fazladan turlar frenindir."
+    ]
+   ],
+   "tablo": [
+    [
+     "Durum",
+     "Erken sürüm. Bu ekranlar oynanabilir prototipten."
+    ],
+    [
+     "Görevler",
+     "Her güneş sistemi 12 görevlik bir bölümdür."
+    ],
+    [
+     "Platform",
+     "Önce iPhone"
+    ]
+   ]
+  }
+ }
+]

@@ -42,6 +42,8 @@
   --line:rgba(240,234,220,.18);--chip:rgba(240,234,220,.08);--accent:#ff9469;color-scheme:dark
 }}
 *{box-sizing:border-box}
+/* Ana sayfadaki ikon, ürün sayfasına geçerken yerine süzülür (destekleyen tarayıcıda). */
+@media (prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.55 var(--face);-webkit-font-smoothing:antialiased}
 a{color:var(--accent);text-underline-offset:.18em;text-decoration-thickness:1px}
@@ -111,15 +113,15 @@ footer a{color:inherit;display:inline-flex;align-items:center;min-height:44px}
 </style>
 </head>
 <body>
-<!-- Ana sayfadaki rafim sahnesinden _build.py ile üretildi; elle düzenleme. -->
+<!-- _uygulamalar/uygulamalar.json kaynağından _build.py ile üretildi; elle düzenleme. -->
 <header class="ust kap genis"><a href="/tr/" class="marka" aria-label="Murphysoft ana sayfa">Murph<b>y</b>soft</a><nav aria-label="Site"><a href="/tr/#apps">Uygulamalar</a><a href="/tr/#contact">İletişim</a><a href="/coverline/" lang="en" hreflang="en" aria-label="EN: English">EN</a></nav></header>
 <main class="kap genis">
-<div class="urun-bas"><img class="ikon" src="/assets/apps/coverline-600.webp" alt="" width="600" height="600"><div><p class="durum">Geliştiriliyor · iPhone</p><h1>Rafım</h1></div></div>
+<div class="urun-bas"><img class="ikon" src="/assets/apps/coverline-600.webp" alt="" width="600" height="600" style="view-transition-name:ik-rafim"><div><p class="durum">Geliştiriliyor · iPhone</p><h1>Rafım</h1></div></div>
 <p class="giris">Fişler ve garantiler tek yerde. Hangi hakkının bugün hâlâ geçerli olduğunu gör.</p>
 <div class="ekranlar" tabindex="0" role="group" aria-label="Rafım ekranları">
-<img src="/assets/shots/coverline-tr-1.webp" width="520" height="1130" loading="lazy" decoding="async" alt="Rafım raf ekranı: ürünler ve kalan günler">
-<img src="/assets/shots/coverline-tr-2.webp" width="520" height="1130" loading="lazy" decoding="async" alt="Rafım haklar ekranı: bir kulaklık için">
-<img src="/assets/shots/coverline-tr-3.webp" width="520" height="1130" loading="lazy" decoding="async" alt="Rafım sorun ekranı: önerilen sıradaki adım">
+<img src="/assets/shots/coverline-tr-1.webp" width="520" height="1127" loading="lazy" decoding="async" alt="Rafım raf ekranı: ürünler ve kalan günler">
+<img src="/assets/shots/coverline-tr-2.webp" width="520" height="1127" loading="lazy" decoding="async" alt="Rafım haklar ekranı: bir kulaklık için">
+<img src="/assets/shots/coverline-tr-3.webp" width="520" height="1127" loading="lazy" decoding="async" alt="Rafım sorun ekranı: önerilen sıradaki adım">
 </div>
 <div class="iki">
 <div>

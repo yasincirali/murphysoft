@@ -43,6 +43,8 @@
   --line:rgba(240,234,220,.18);--chip:rgba(240,234,220,.08);--accent:#ff9469;color-scheme:dark
 }}
 *{box-sizing:border-box}
+/* Ana sayfadaki ikon, ürün sayfasına geçerken yerine süzülür (destekleyen tarayıcıda). */
+@media (prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.55 var(--face);-webkit-font-smoothing:antialiased}
 a{color:var(--accent);text-underline-offset:.18em;text-decoration-thickness:1px}
@@ -112,16 +114,16 @@ footer a{color:inherit;display:inline-flex;align-items:center;min-height:44px}
 </style>
 </head>
 <body>
-<!-- Ana sayfadaki birdie sahnesinden _build.py ile üretildi; elle düzenleme. -->
+<!-- _uygulamalar/uygulamalar.json kaynağından _build.py ile üretildi; elle düzenleme. -->
 <header class="ust kap genis"><a href="/" class="marka" aria-label="Murphysoft home">Murph<b>y</b>soft</a><nav aria-label="Site"><a href="/#apps">Apps</a><a href="/#contact">Contact</a><a href="/birdie-smash/tr/" lang="tr" hreflang="tr" aria-label="TR: Türkçe">TR</a></nav></header>
 <main class="kap genis">
-<div class="urun-bas"><img class="ikon" src="/assets/apps/birdie-smash-600.webp" alt="" width="600" height="600"><div><p class="durum">Live · iPhone and iPad</p><h1>Birdie Smash</h1></div></div>
+<div class="urun-bas"><img class="ikon" src="/assets/apps/birdie-smash-600.webp" alt="" width="600" height="600" style="view-transition-name:ik-birdie"><div><p class="durum">Live · iPhone and iPad</p><h1>Birdie Smash</h1></div></div>
 <p class="giris">Arcade badminton. Swipe to hit, time your smash and climb the career. No account needed.</p>
 <p class="eylem"><a class="btn" href="https://apps.apple.com/tr/app/birdie-smash/id6824684283">App Store</a></p>
 <div class="ekranlar" tabindex="0" role="group" aria-label="Birdie Smash screens">
-<img src="/assets/shots/birdie-en-1.webp" width="520" height="1130" loading="lazy" decoding="async" alt="Birdie Smash match: a long rally in a full hall">
-<img src="/assets/shots/birdie-en-2.webp" width="520" height="1130" loading="lazy" decoding="async" alt="Birdie Smash career: the Tokyo stop of the Asia Tour">
-<img src="/assets/shots/birdie-en-3.webp" width="520" height="1130" loading="lazy" decoding="async" alt="Birdie Smash workshop: racket weight, balance and tension">
+<img src="/assets/shots/birdie-en-1.webp" width="520" height="1127" loading="lazy" decoding="async" alt="Birdie Smash match: a long rally in a full hall">
+<img src="/assets/shots/birdie-en-2.webp" width="520" height="1127" loading="lazy" decoding="async" alt="Birdie Smash career: the Tokyo stop of the Asia Tour">
+<img src="/assets/shots/birdie-en-3.webp" width="520" height="1127" loading="lazy" decoding="async" alt="Birdie Smash workshop: racket weight, balance and tension">
 </div>
 <div class="iki">
 <div>

@@ -29,6 +29,8 @@
   --line:rgba(240,234,220,.18);--chip:rgba(240,234,220,.08);--accent:#ff9469;color-scheme:dark
 }}
 *{box-sizing:border-box}
+/* Ana sayfadaki ikon, ürün sayfasına geçerken yerine süzülür (destekleyen tarayıcıda). */
+@media (prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.55 var(--face);-webkit-font-smoothing:antialiased}
 a{color:var(--accent);text-underline-offset:.18em;text-decoration-thickness:1px}
