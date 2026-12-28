@@ -1,9 +1,10 @@
 // GEÇİCİ: çalıştırıcıdaki hazır Chrome'u protokolüyle sürer; paket kurulmaz.
 import { spawn } from 'node:child_process'; import fs from 'node:fs';
+const G = +process.argv[2] || 0, PORT = 9333 + G;
 fs.mkdirSync('cikti', { recursive: true });
-spawn('google-chrome', ['--headless=new', '--remote-debugging-port=9333', '--no-first-run', '--hide-scrollbars', '--user-data-dir=/tmp/ch', 'about:blank'], { stdio: 'ignore' });
+spawn('google-chrome', ['--headless=new', '--remote-debugging-port=' + PORT, '--no-first-run', '--hide-scrollbars', '--user-data-dir=/tmp/ch' + G, 'about:blank'], { stdio: 'ignore' });
 const bekle = ms => new Promise(r => setTimeout(r, ms));
-let v; for (let i = 0; i < 40 && !v; i++) { await bekle(300); try { v = await (await fetch('http://127.0.0.1:9333/json/version')).json(); } catch {} }
+let v; for (let i = 0; i < 40 && !v; i++) { await bekle(300); try { v = await (await fetch(`http://127.0.0.1:${PORT}/json/version`)).json(); } catch {} }
 const ws = new WebSocket(v.webSocketDebuggerUrl); await new Promise(r => ws.onopen = r);
 let no = 0; const soz = new Map(), din = [];
 ws.onmessage = m => { const d = JSON.parse(m.data); if (d.id) { const s = soz.get(d.id); soz.delete(d.id); d.error ? s[1](new Error(d.error.message)) : s[0](d.result); } else din.forEach(f => f(d)); };
@@ -35,5 +36,5 @@ async function kosu(ad, yol, w, h, { azalt = false, dokunma = w < 900, anasayfa 
 }
 const isler = [['tr320', '/tr/', 320, 568], ['tr390', '/tr/', 390, 844], ['en390', '/', 390, 844], ['en820', '/', 820, 1180], ['en1440', '/', 1440, 900], ['tr1440', '/tr/', 1440, 900], ['tr844y', '/tr/', 844, 390], ['tr1920', '/tr/', 1920, 1080], ['tr390az', '/tr/', 390, 844, { azalt: true }], ['en1440az', '/', 1440, 900, { azalt: true }],
   ['tennis390', '/tennis-smash/tr/', 390, 844, { anasayfa: false }], ['padel1440', '/padel-smash/tr/', 1440, 900, { anasayfa: false }]];
-for (const i of isler) try { await kosu(...i); } catch (e) { rapor.kosu.push({ ad: i[0], coktu: String(e.stack) }); }
-fs.writeFileSync('cikti/rapor.json', JSON.stringify(rapor, null, 1)); console.log(JSON.stringify(rapor)); process.exit(0);
+for (const i of isler.filter((_, n) => n % 4 === G)) try { await kosu(...i); } catch (e) { rapor.kosu.push({ ad: i[0], coktu: String(e.stack) }); }
+fs.writeFileSync(`cikti/rapor${G}.json`, JSON.stringify(rapor, null, 1)); process.exit(0);
