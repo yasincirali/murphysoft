@@ -186,7 +186,7 @@ html:not(.js) .duser { position: static; display: flex; flex-wrap: wrap; gap: 12
 @media (max-width: 1000px) { .karo { grid-column: span var(--en2, 3); } }
 @media (max-width: 860px) {
   .soz { grid-template-columns: minmax(0, 1fr); gap: 12px; }
-  .harfler { margin-top: clamp(128px, 24vh, 260px); }
+  .harfler { margin-top: clamp(142px, 24vh, 260px); }
   .ic { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr) auto; gap: 14px; padding: calc(66px + env(safe-area-inset-top, 0px)) 20px calc(16px + env(safe-area-inset-bottom, 0px)); justify-items: center; }
   .bilgi { justify-self: stretch; display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: 14px; align-items: center; }
   .bilgi .tus { width: 66px; margin: 0; grid-row: 1 / 3; } .bilgi .durum { justify-self: start; font-size: .875rem; padding: 5px 11px; } .bilgi h2 { margin: 4px 0 0; font-size: clamp(2.1rem, 10.4vw, 3.2rem); } .bilgi > p { display: none; } .bilgi > .sayac { position: absolute; left: 0; top: calc(100% + 10px); } .bilgi .eylem { display: none; }
@@ -199,7 +199,7 @@ html:not(.js) .duser { position: static; display: flex; flex-wrap: wrap; gap: 12
   .karo.tek:not(.gen) .tel { width: 34%; right: 5%; top: 22%; }
   .ters button { grid-template-columns: 1fr; } .court { height: 30%; } .cage { height: 36%; }
 }
-@media (max-width: 480px) { .menu a:first-child { display: none; } }
+@media (max-width: 480px) { .menu a:first-child { display: none; } .menu a { padding: 0 12px; } }
 /* Yan çevrilmiş telefon: sahne ekrandan uzun, yapışmasın; içerik akarken adımlar yine değişir. */
 @media (max-height: 539px) { .sahne { height: auto; } .ic { position: relative; } }
 @media (min-width: 861px) { .adimlar .eylem { display: none; } }
