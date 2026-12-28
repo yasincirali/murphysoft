@@ -199,6 +199,8 @@ html:not(.js) .duser { position: static; display: flex; flex-wrap: wrap; gap: 12
   .ters button { grid-template-columns: 1fr; } .court { height: 30%; } .cage { height: 36%; }
 }
 @media (max-width: 480px) { .menu a:first-child { display: none; } }
+/* Yan çevrilmiş telefon: sahne ekrandan uzun, yapışmasın; içerik akarken adımlar yine değişir. */
+@media (max-height: 539px) { .sahne { height: auto; } .ic { position: relative; } }
 @media (min-width: 861px) { .adimlar .eylem { display: none; } }
 @media (prefers-reduced-motion: reduce) {
   .sahne { height: auto; } .ic { position: relative; } .dev { transform: translate3d(2vw, -50%, 0); } .govde { transform: none; }
