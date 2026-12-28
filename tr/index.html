@@ -52,6 +52,7 @@
 *, *::before, *::after { box-sizing: border-box; }
 [hidden] { display: none !important; }
 html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; scroll-padding-top: 0; }
+html { overflow-x: clip; }
 body { margin: 0; background: var(--zemin); color: var(--murekkep); font: 400 clamp(1.05rem, 1rem + .3vw, 1.25rem)/1.4 var(--face); overflow-x: clip; -webkit-font-smoothing: antialiased; }
 h1, h2, h3, p, ul, dl, dd { margin: 0; padding: 0; } ul { list-style: none; }
 a { color: inherit; } button { font: inherit; color: inherit; }
@@ -64,8 +65,9 @@ img { display: block; max-width: 100%; }
 .ust { position: fixed; z-index: 20; inset: 0 0 auto; padding: calc(10px + env(safe-area-inset-top, 0px)) var(--ken) 10px; display: flex; justify-content: space-between; align-items: center; pointer-events: none; color: #fff; transition: color .25s linear; }
 html.acik .ust { color: var(--murekkep); }
 .ust > * { pointer-events: auto; }
-.marka { font-weight: 800; font-size: 1.35rem; letter-spacing: -.035em; text-decoration: none; min-height: 48px; display: inline-flex; align-items: center; }
+.marka { font-weight: 800; font-size: 1.35rem; letter-spacing: -.035em; text-decoration: none; min-height: 48px; display: inline-flex; align-items: center; padding: 0 15px; margin-left: -15px; border-radius: 99px; background: rgba(12,12,15,.34); transition: background-color .25s linear; } html.acik .marka { background: var(--zemin); }
 .marka b { display: inline-block; transform: translateY(.14em) rotate(13deg); transform-origin: 50% 85%; } html.acik .marka b { color: var(--kiremit); }
+.menu, .marka { -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); }
 .menu { display: flex; background: rgba(12,12,15,.34); border-radius: 99px; padding: 3px; color: #fff; transition: background-color .25s linear; } html.acik .menu { background: var(--murekkep); }
 .menu a { text-decoration: none; font-weight: 600; font-size: 1rem; min-height: 44px; min-width: 44px; padding: 0 16px; border-radius: 99px; display: inline-flex; align-items: center; justify-content: center; transition: background-color .18s, color .18s; }
 
@@ -82,7 +84,7 @@ html.acik .ust { color: var(--murekkep); }
 .soz h1 { font-weight: 700; font-size: clamp(2.15rem, 1.1rem + 3.7vw, 5rem); line-height: .98; letter-spacing: -.045em; text-wrap: balance; max-width: 11em; }
 .soz .alt { color: var(--soluk); max-width: 27em; margin-bottom: 18px; }
 .ipucu { min-height: 1.4em; margin-top: 12px; font-size: 1rem; font-weight: 600; color: var(--kiremit); }
-.harfler { --b: min(19vw, calc(44 * var(--vh))); font-weight: 800; font-size: var(--b); line-height: .9; letter-spacing: -.055em; display: flex; justify-content: center; margin-top: clamp(150px, 25vh, 300px); user-select: none; -webkit-user-select: none; }
+.harfler { --b: min(19vw, calc(44 * var(--vh))); font-weight: 800; font-size: var(--b); line-height: .9; letter-spacing: -.055em; display: flex; justify-content: center; margin-top: clamp(150px, 25vh, 300px); user-select: none; -webkit-user-select: none; padding-bottom: .1em; }
 .harfler span { display: inline-block; transform-origin: 50% 85%; }
 .harfler .y { color: var(--kiremit); cursor: pointer; transform: translateY(.13em) rotate(13deg); transition: transform .55s var(--yay), color .3s; border-radius: .1em; }
 .harfler.saglam .y { transform: none; color: inherit; }
@@ -154,9 +156,9 @@ html:not(.js) .duser { position: static; display: flex; flex-wrap: wrap; gap: 12
 .karo .tel { position: absolute; width: 54%; max-width: 250px; right: 24px; top: 60%; rotate: -6deg; transition: translate .6s var(--cik), rotate .6s var(--cik); }
 .karo .tel + .tel { display: none; }
 /* Ekranın ilginç yeri alttaysa (json: "kadraj": "alt") telefon alt yarısını gösterir. */
-.karo.alt .tel { aspect-ratio: 520 / 760; object-fit: cover; object-position: 50% 100%; border-radius: 9.2% / 6.3%; }
-.karo.gen .yz { width: 50%; } .karo.gen h3 { font-size: clamp(2.6rem, 5vw, 5.4rem); } .karo.gen p { font-size: clamp(1.05rem, 1rem + .4vw, 1.35rem); }
-.karo.gen .tel { width: 30%; max-width: 290px; right: 21%; top: 13%; z-index: 2; } .karo.gen .tel + .tel { display: block; right: -2%; top: 30%; rotate: 7deg; z-index: 1; }
+.karo.alt .tel { aspect-ratio: 520 / 560; object-fit: cover; object-position: 50% 100%; border-radius: 9.2% / 8.5%; box-shadow: 0 0 0 5px #2b3050, 0 0 0 6px rgba(255,255,255,.3), 0 30px 60px -18px #000; }
+.karo.gen .yz { width: 47%; } .karo.gen h3 { font-size: clamp(2.6rem, 5vw, 5.4rem); } .karo.gen p { font-size: clamp(1.05rem, 1rem + .4vw, 1.35rem); }
+.karo.gen .tel { width: 30%; max-width: 290px; right: 19%; top: 13%; z-index: 2; } .karo.gen .tel + .tel { display: block; right: -2%; top: 30%; rotate: 7deg; z-index: 1; }
 @media (hover: hover) and (pointer: fine) { .karo:hover .tel { translate: 0 -22px; rotate: -3deg; } .karo:hover .tel + .tel { translate: 0 -34px; rotate: 4deg; } }
 .sirada { grid-column: 1 / -1; border-radius: var(--ro); border: 2.5px dashed rgba(23,21,15,.3); min-height: clamp(120px, 14vw, 210px); padding: 24px var(--ken); display: flex; flex-wrap: wrap; gap: 4px 28px; align-items: center; justify-content: space-between; } .sirada b { font-size: clamp(1.7rem, 3.4vw, 3.6rem); letter-spacing: -.045em; line-height: 1; } .sirada span { color: var(--soluk); max-width: 24em; }
 
@@ -190,12 +192,12 @@ html:not(.js) .duser { position: static; display: flex; flex-wrap: wrap; gap: 12
   .ic { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr) auto; gap: 14px; padding: calc(66px + env(safe-area-inset-top, 0px)) 20px calc(16px + env(safe-area-inset-bottom, 0px)); justify-items: center; }
   .bilgi { justify-self: stretch; display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: 14px; align-items: center; }
   .bilgi .tus { width: 66px; margin: 0; grid-row: 1 / 3; } .bilgi .durum { justify-self: start; font-size: .875rem; padding: 5px 11px; } .bilgi h2 { margin: 4px 0 0; font-size: clamp(2.1rem, 10.4vw, 3.2rem); } .bilgi > p { display: none; } .bilgi > .sayac { position: absolute; left: 0; top: calc(100% + 10px); } .bilgi .eylem { display: none; }
-  .cihaz { height: 100%; min-height: 0; } .govde { height: 100%; max-height: 520px; }
+  .cihaz { height: 100%; min-height: 0; } .govde { height: 100%; max-height: 760px; }
   .adimlar { justify-self: stretch; } .adimlar ul { display: grid; } .adimlar li { grid-area: 1 / 1; padding: 0; opacity: 0; transform: translateY(12px); max-width: none; font-size: 1rem; } .adimlar li.acik { transform: none; } .adimlar li b { font-size: 1.45rem; margin-bottom: 4px; }
   .adimlar .eylem { display: flex !important; margin-top: 14px; } .adimlar .btn { min-height: 48px; padding: 0 20px; background: #fff; color: #17150f; } .adimlar .btn.ince { background: none; color: #fff; }
   .dev { top: 44%; font-size: 46vw; }
-  .duvar { gap: 10px; } .karo { height: 356px; } .karo.gen { height: 520px; } .karo:not(.gen) p { display: none; } .karo .durum { font-size: .8125rem; padding: 5px 10px; } .karo h3 { font-size: clamp(1.4rem, 6.3vw, 2.2rem); margin: 9px 0; } .karo .tel { width: 66%; right: -5%; top: 52%; } .karo .tus { width: 60px; margin-bottom: 12px; } .karo .sayac { left: 88px; top: 32px; padding: 6px 11px; }
-  .karo.gen .yz { width: 100%; } .karo.gen h3 { font-size: clamp(2.5rem, 12vw, 3.6rem); } .karo.gen .tel { width: 41%; right: 33%; top: 57%; } .karo.gen .tel + .tel { width: 41%; right: 0; top: 50%; } .karo.gen .tus { width: 76px; }
+  .duvar { gap: 10px; } .karo { height: 356px; } .karo.gen { height: 520px; } .karo:not(.gen) p { display: none; } .karo .durum { font-size: .8125rem; padding: 5px 10px; } .karo h3 { font-size: clamp(1.15rem, 6vw, 2.2rem); margin: 9px 0; } .karo .tel { width: 64%; right: -5%; top: 58%; } .karo .tus { width: 60px; margin-bottom: 12px; } .karo .sayac { left: 88px; top: 32px; padding: 6px 11px; }
+  .karo.gen .yz { width: 100%; } .karo.gen h3 { font-size: clamp(2.5rem, 12vw, 3.6rem); } .karo.gen .tel { width: 41%; right: 33%; top: 61%; } .karo.gen .tel + .tel { width: 41%; right: 0; top: 57%; } .karo.gen .tus { width: 76px; }
   .karo.tek:not(.gen) .tel { width: 34%; right: 5%; top: 22%; }
   .ters button { grid-template-columns: 1fr; } .court { height: 30%; } .cage { height: 36%; }
 }

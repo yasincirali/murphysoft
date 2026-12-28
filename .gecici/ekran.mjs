@@ -34,7 +34,7 @@ async function kosu(ad, yol, w, h, { azalt = false, dokunma = w < 900, anasayfa 
   }
   sonuc.hatalar = hatalar; rapor.kosu.push(sonuc); await cdp('Target.closeTarget', { targetId });
 }
-const isler = [['tr320', '/tr/', 320, 568], ['tr390', '/tr/', 390, 844], ['en390', '/', 390, 844], ['en820', '/', 820, 1180], ['en1440', '/', 1440, 900], ['tr1440', '/tr/', 1440, 900], ['tr844y', '/tr/', 844, 390], ['tr1920', '/tr/', 1920, 1080], ['tr390az', '/tr/', 390, 844, { azalt: true }], ['en1440az', '/', 1440, 900, { azalt: true }],
-  ['tennis390', '/tennis-smash/tr/', 390, 844, { anasayfa: false }], ['padel1440', '/padel-smash/tr/', 1440, 900, { anasayfa: false }]];
+const isler = [['tr320', '/tr/', 320, 568], ['tr390', '/tr/', 390, 844], ['en1440', '/', 1440, 900], ['en820', '/', 820, 1180],
+];
 for (const i of isler.filter((_, n) => n % 4 === G)) try { await kosu(...i); } catch (e) { rapor.kosu.push({ ad: i[0], coktu: String(e.stack) }); }
 fs.writeFileSync(`cikti/rapor${G}.json`, JSON.stringify(rapor, null, 1)); process.exit(0);
