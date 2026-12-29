@@ -143,7 +143,7 @@ html:not(.js) .duser { position: static; display: flex; flex-wrap: wrap; gap: 12
 .duvarb .baslik { padding: 0 calc(var(--ken) - 14px) clamp(24px, 5vh, 56px); }
 .suz { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; padding: 4px 6px 20px; } .suz button { flex: none; min-height: 48px; padding: 0 20px; border: 0; border-radius: 99px; background: rgba(23,21,15,.09); font-weight: 600; cursor: pointer; transition: background-color .18s, color .18s; } .suz button[aria-pressed="true"] { background: var(--murekkep); color: var(--zemin); }
 .duvar { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 14px; perspective: 1800px; }
-.karo { --rx: 0deg; --ry: 0deg; grid-column: span var(--en, 2); position: relative; isolation: isolate; overflow: hidden; border-radius: var(--ro); background: var(--c); color: #fff; height: clamp(470px, 40vw, 620px); transform: rotateX(var(--rx)) rotateY(var(--ry)); transition: transform .35s var(--cik); }
+.karo { scroll-margin-top: calc(78px + env(safe-area-inset-top, 0px)); --rx: 0deg; --ry: 0deg; grid-column: span var(--en, 2); position: relative; isolation: isolate; overflow: hidden; border-radius: var(--ro); background: var(--c); color: #fff; height: clamp(470px, 40vw, 620px); transform: rotateX(var(--rx)) rotateY(var(--ry)); transition: transform .35s var(--cik); }
 .karo .deco { z-index: -2; } .karo .yz { padding: clamp(18px, 2vw, 32px); }
 .karo .tus { width: clamp(64px, 6vw, 92px); margin-bottom: 18px; }
 .karo h3 { font-weight: 800; font-size: clamp(1.9rem, 2.9vw, 3rem); line-height: .95; letter-spacing: -.045em; margin: 12px 0 10px; }
