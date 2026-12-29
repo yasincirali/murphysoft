@@ -1,0 +1,22 @@
+# GEÇİCİ: yeni ana sayfanın gerçek tarayıcı görüntüleri. Birleştirmeden önce silinir.
+name: gecici-ekran
+on:
+  push:
+    branches: [site/karo-deneme]
+permissions:
+  contents: write
+jobs:
+  ekran:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python3 -m http.server 8080 --bind 127.0.0.1 >/dev/null 2>&1 &
+          sleep 1
+          for g in 0 1 2 3; do node .gecici/ekran.mjs $g & done
+          wait %2 %3 %4 %5
+      - run: |
+          cd cikti && git init -q -b ekran-sonuc && git add -A
+          git -c user.name=github-actions -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -qm "Geçici ekran görüntüleri"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" ekran-sonuc
