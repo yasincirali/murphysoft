@@ -414,6 +414,10 @@ html:not(.js) .duser { position: static; display: flex; flex-wrap: wrap; gap: 12
   if (!reduce) karolar.forEach(function (k, i) { k.classList.add('bekle', 'giris'); k.style.setProperty('--g', (i % 3) * 70 + 'ms'); });
   if (reduce) hepsi('.baslik.bekle').forEach(function (b) { b.classList.remove('bekle'); });
   var gz = new IntersectionObserver(function (es) { es.forEach(function (e) { if (!e.isIntersecting) return; var k = e.target; k.classList.remove('bekle'); gz.unobserve(k); setTimeout(function () { k.classList.remove('giris'); }, 1500); }); }, { rootMargin: '0px 0px -12% 0px', threshold: .05 });
+  /* Bağlantıyla gelinen karo girişini beklemez: bekleyen karo 90 px aşağıda durduğundan tarayıcı yanlış yere kaydırırdı. */
+  function hazirla(h) { var k = h.length > 1 && $(h.slice(1)); if (!k || !k.classList.contains('bekle')) return false; k.style.transition = 'none'; k.classList.remove('bekle', 'giris'); void k.offsetHeight; k.style.transition = ''; return k; }
+  document.addEventListener('click', function (e) { var a = e.target.closest && e.target.closest('a[href^="#"]'); if (a) hazirla(a.getAttribute('href')); }, true);
+  var ilk = hazirla(location.hash); if (ilk) ilk.scrollIntoView({ behavior: 'instant' });
   hepsi('.bekle').forEach(function (k) { gz.observe(k); });
   var yz = new IntersectionObserver(function (es) { es.forEach(function (e) { e.target.classList.toggle('gor', e.isIntersecting); }); });
   karolar.forEach(function (k) { yz.observe(k); });
