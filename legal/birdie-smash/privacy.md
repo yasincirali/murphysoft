@@ -1,6 +1,6 @@
 # Birdie Smash Privacy Policy
 
-Version: 4 · Effective: 2 January 2027
+Version: 5 · Effective: 2 January 2027
 
 Birdie Smash is a badminton game by Murphysoft, an independent developer. This policy describes what the game actually does.
 
@@ -9,7 +9,7 @@ Birdie Smash is a badminton game by Murphysoft, an independent developer. This p
 - We have no servers of our own and receive no personal data about you.
 - Online matches are optional. They use Apple's Game Center and Unity Gaming Services, which work with an anonymous player ID; the name you type in the game is not sent to them (see "Online matches").
 - No account is needed. You are never asked for a name, e-mail address or phone number.
-- The game shows ads from Google AdMob: a small banner in the menu, a short video after a match for extra Feathers if you choose it, and after a final or an online match a reward video you can skip. Google's ad service processes some device data to deliver these ads (see "Ads").
+- The game shows ads from Google AdMob: a small banner in the menu and, if you choose it, a short video after a match for extra Feathers. Google's ad service processes some device data to deliver these ads (see "Ads").
 - Apple services: the App Store for optional purchases, iCloud for backing up your progress, Game Center for achievements and matches with friends.
 - To improve the game we collect anonymous gameplay statistics with GameAnalytics (see "Game statistics").
 
@@ -50,7 +50,7 @@ Unity processes this data under its own [privacy policy](https://unity.com/legal
 
 ## Ads (Google AdMob)
 
-The game shows a banner ad in the menu and, if you tap "+50% reward · watch an ad" after a match, a short video ad. After a final or an online match a reward video is offered automatically: a short screen tells you what you will earn and lets you skip it before the video starts. There are no ads during a match.
+The game shows a banner ad in the menu and, if you tap "+50% reward · watch an ad" after a match, a short video ad. Reward videos open only if you choose them. No video starts on its own or interrupts a match. There are no ads during a match.
 
 To deliver and measure these ads, Google's AdMob service (Google LLC) receives data from your phone: your IP address, device and operating system type, app version, a device advertising identifier only if you allow it (see below), and how you interact with the ads. Google uses this under its own [privacy policy](https://policies.google.com/privacy) and [how Google uses data from apps](https://policies.google.com/technologies/partner-sites). We do not receive this data.
 
@@ -64,7 +64,7 @@ To improve the game we collect anonymous gameplay statistics with GameAnalytics:
 
 ## Sound, haptics and permissions
 
-Racket sounds are generated on your phone. Haptics use your phone's vibration motor. The game does not ask for microphone, camera, location, contacts, photos or notification permission. It may ask for tracking for ads (see "Ads") and, when you open the friends page, for your Game Center friends list (see "Game Center").
+Racket sounds are generated on your phone. Haptics use your phone's vibration motor. The game does not ask for microphone, camera, location, contacts or photos permission. When you win the match of the day, we ask whether you want to hear when the next one is ready. If you do, iOS asks for notification permission, you get at most one notification a day, and you can turn it off in Settings. It may ask for tracking for ads (see "Ads") and, when you open the friends page, for your Game Center friends list (see "Game Center").
 
 ## Information Apple collects
 

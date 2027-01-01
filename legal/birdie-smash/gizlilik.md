@@ -1,6 +1,6 @@
 # Birdie Smash Gizlilik Politikası
 
-Sürüm: 4 · Yürürlük: 2 Ocak 2027
+Sürüm: 5 · Yürürlük: 2 Ocak 2027
 
 Birdie Smash, bağımsız geliştirici Murphysoft'un badminton oyunudur. Bu metin oyunun gerçekte ne yaptığını anlatır.
 
@@ -9,7 +9,7 @@ Birdie Smash, bağımsız geliştirici Murphysoft'un badminton oyunudur. Bu meti
 - Kendi sunucumuz yoktur, senin hakkında kişisel veri almayız.
 - Çevrim içi maç isteğe bağlıdır. Apple'ın Game Center'ı ve Unity Gaming Services kullanılır; ikisi de anonim bir oyuncu kimliğiyle çalışır, oyunda yazdığın ad onlara gönderilmez ("Çevrim içi maçlar" bölümü).
 - Hesap açman gerekmez. Ad, e-posta ya da telefon numarası istenmez.
-- Oyun Google AdMob reklamları gösterir: menüde küçük bir şerit, istersen maç sonunda ek Tüy için kısa bir video, final ya da çevrim içi maçtan sonra da atlayabileceğin bir ödüllü video. Google'ın reklam hizmeti bu reklamları göstermek için bazı cihaz verilerini işler ("Reklamlar" bölümü).
+- Oyun Google AdMob reklamları gösterir: menüde küçük bir şerit ve istersen maç sonunda ek Tüy için kısa bir video. Google'ın reklam hizmeti bu reklamları göstermek için bazı cihaz verilerini işler ("Reklamlar" bölümü).
 - Apple hizmetleri: isteğe bağlı satın alma için App Store, ilerlemeni yedeklemek için iCloud, başarımlar ve arkadaşınla maç için Game Center.
 - Oyunu iyileştirmek için GameAnalytics ile anonim oyun istatistikleri toplarız ("Oyun istatistikleri" bölümü).
 
@@ -50,7 +50,7 @@ Unity bu verileri kendi [gizlilik politikasıyla](https://unity.com/legal/privac
 
 ## Reklamlar (Google AdMob)
 
-Oyun menüde bir şerit reklam ve maç sonunda "Ödüle +%50 · reklam izle"ye dokunursan kısa bir video reklam gösterir. Final ya da çevrim içi maçtan sonra ödüllü bir video kendiliğinden önerilir: video başlamadan kısa bir ekran ne kazanacağını söyler ve atlamanı sağlar. Maç sırasında reklam yoktur.
+Oyun menüde bir şerit reklam ve maç sonunda "Ödüle +%50 · reklam izle"ye dokunursan kısa bir video reklam gösterir. Ödüllü videolar yalnız sen seçersen açılır. Hiçbir video kendiliğinden başlamaz ya da maçı bölmez. Maç sırasında reklam yoktur.
 
 Bu reklamları göstermek ve ölçmek için Google'ın AdMob hizmeti (Google LLC) telefonundan şu verileri alır: IP adresin, cihaz ve işletim sistemi türü, uygulama sürümü, yalnız izin verirsen reklam kimliği (aşağıda) ve reklamlarla nasıl etkileşime girdiğin. Google bunları kendi [gizlilik politikasıyla](https://policies.google.com/privacy) ve [uygulamalardan gelen verileri nasıl kullandığını anlattığı sayfadaki](https://policies.google.com/technologies/partner-sites) kurallarla işler. Bu veriler bize ulaşmaz.
 
@@ -64,7 +64,7 @@ Oyunu iyileştirmek için GameAnalytics ile anonim oyun istatistikleri toplarız
 
 ## Ses, titreşim ve izinler
 
-Raket sesleri telefonunda üretilir. Titreşim telefonunun titreşim motorunu kullanır. Oyun mikrofon, kamera, konum, rehber, fotoğraf ya da bildirim izni istemez. Reklamlar için izleme ("Reklamlar" bölümü) ve arkadaş sayfasını açtığında Game Center arkadaş listesi ("Game Center" bölümü) için izin isteyebilir.
+Raket sesleri telefonunda üretilir. Titreşim telefonunun titreşim motorunu kullanır. Oyun mikrofon, kamera, konum, rehber ya da fotoğraf izni istemez. Günün maçını kazandığında, yenisi hazır olunca haber verilsin mi diye sorarız. İstersen iOS bildirim izni açılır, günde en çok bir bildirim gelir ve Ayarlar'dan kapatabilirsin. Reklamlar için izleme ("Reklamlar" bölümü) ve arkadaş sayfasını açtığında Game Center arkadaş listesi ("Game Center" bölümü) için izin isteyebilir.
 
 ## Apple'ın topladığı bilgiler
 
