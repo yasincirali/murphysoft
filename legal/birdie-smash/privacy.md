@@ -1,6 +1,6 @@
 # Birdie Smash Privacy Policy
 
-Version: 3 · Effective: 29 November 2026
+Version: 4 · Effective: 2 January 2027
 
 Birdie Smash is a badminton game by Murphysoft, an independent developer. This policy describes what the game actually does.
 
@@ -11,7 +11,7 @@ Birdie Smash is a badminton game by Murphysoft, an independent developer. This p
 - No account is needed. You are never asked for a name, e-mail address or phone number.
 - The game shows ads from Google AdMob: a small banner in the menu, a short video after a match for extra Feathers if you choose it, and after a final or an online match a reward video you can skip. Google's ad service processes some device data to deliver these ads (see "Ads").
 - Apple services: the App Store for optional purchases, iCloud for backing up your progress, Game Center for achievements and matches with friends.
-- There is no analytics or tracking tool of our own.
+- To improve the game we collect anonymous gameplay statistics with GameAnalytics (see "Game statistics").
 
 ## What stays on your device
 
@@ -30,7 +30,7 @@ If you are signed in to iCloud, the game also keeps a copy of the same progress 
 
 ## In-app purchases (optional)
 
-You can buy Feather packs in the game. Payment is handled entirely by Apple through the App Store; we never receive your card details, name or Apple Account. The game records only which purchase was delivered, on your phone and in your iCloud backup, so the same purchase is never counted twice. Apple's terms and [privacy policy](https://www.apple.com/legal/privacy/) apply to payments.
+You can buy Feather packs in the game. Payment is handled entirely by Apple through the App Store; we never receive your card details, name or Apple Account. The game records only which purchase was delivered, on your phone and in your iCloud backup, so the same purchase is never counted twice; the pack bought and its price are also part of the anonymous game statistics (see "Game statistics"). Apple's terms and [privacy policy](https://www.apple.com/legal/privacy/) apply to payments.
 
 ## Game Center (optional)
 
@@ -57,6 +57,10 @@ To deliver and measure these ads, Google's AdMob service (Google LLC) receives d
 - **Your choice in the EU, EEA, UK and Switzerland:** on first launch Google's consent form may ask whether ads can be personalised. If you say no, you see non-personalised ads, and the game works the same.
 - **Tracking permission (iPhone):** iOS may ask whether the game may track you across other apps. If you do not allow it, no advertising identifier is shared and the game works the same. You can change this in iPhone Settings › Privacy & Security › Tracking.
 - Ads are limited to content suitable for all ages.
+
+## Game statistics (GameAnalytics)
+
+To improve the game we collect anonymous gameplay statistics with GameAnalytics: screens opened and time spent, buttons tapped, match results, ad and feather shop steps, the pack bought and its price, and error codes. We do not send your name, email, player name, Game Center ID or location; GameAnalytics counts devices with a random identifier. In the EU, UK and Switzerland this data is sent only if you allow it in the consent form. You can turn it off at any time in Settings › Share game statistics. GameAnalytics privacy policy: [gameanalytics.com/privacy](https://gameanalytics.com/privacy)
 
 ## Sound, haptics and permissions
 

@@ -1,6 +1,6 @@
 # Birdie Smash Gizlilik Politikası
 
-Sürüm: 3 · Yürürlük: 29 Kasım 2026
+Sürüm: 4 · Yürürlük: 2 Ocak 2027
 
 Birdie Smash, bağımsız geliştirici Murphysoft'un badminton oyunudur. Bu metin oyunun gerçekte ne yaptığını anlatır.
 
@@ -11,7 +11,7 @@ Birdie Smash, bağımsız geliştirici Murphysoft'un badminton oyunudur. Bu meti
 - Hesap açman gerekmez. Ad, e-posta ya da telefon numarası istenmez.
 - Oyun Google AdMob reklamları gösterir: menüde küçük bir şerit, istersen maç sonunda ek Tüy için kısa bir video, final ya da çevrim içi maçtan sonra da atlayabileceğin bir ödüllü video. Google'ın reklam hizmeti bu reklamları göstermek için bazı cihaz verilerini işler ("Reklamlar" bölümü).
 - Apple hizmetleri: isteğe bağlı satın alma için App Store, ilerlemeni yedeklemek için iCloud, başarımlar ve arkadaşınla maç için Game Center.
-- Bize ait analitik ya da izleme aracı yoktur.
+- Oyunu iyileştirmek için GameAnalytics ile anonim oyun istatistikleri toplarız ("Oyun istatistikleri" bölümü).
 
 ## Cihazında kalanlar
 
@@ -30,7 +30,7 @@ iCloud'a giriş yaptıysan oyun aynı ilerlemenin bir kopyasını kendi iCloud h
 
 ## Uygulama içi satın alma (isteğe bağlı)
 
-Oyunda Tüy paketi satın alabilirsin. Ödemeyi baştan sona Apple, App Store üzerinden yapar; kart bilgin, adın ya da Apple Hesabın bize hiç ulaşmaz. Oyun yalnızca hangi satın almanın teslim edildiğini telefonunda ve iCloud yedeğinde kaydeder ki aynı satın alma iki kez sayılmasın. Ödemelere Apple'ın koşulları ve [gizlilik politikası](https://www.apple.com/legal/privacy/) uygulanır.
+Oyunda Tüy paketi satın alabilirsin. Ödemeyi baştan sona Apple, App Store üzerinden yapar; kart bilgin, adın ya da Apple Hesabın bize hiç ulaşmaz. Oyun yalnızca hangi satın almanın teslim edildiğini telefonunda ve iCloud yedeğinde kaydeder ki aynı satın alma iki kez sayılmasın; satın alınan paket ve fiyatı anonim oyun istatistiklerine de girer ("Oyun istatistikleri" bölümü). Ödemelere Apple'ın koşulları ve [gizlilik politikası](https://www.apple.com/legal/privacy/) uygulanır.
 
 ## Game Center (isteğe bağlı)
 
@@ -57,6 +57,10 @@ Bu reklamları göstermek ve ölçmek için Google'ın AdMob hizmeti (Google LLC
 - **AB, AEA, Birleşik Krallık ve İsviçre'de seçim senin:** ilk açılışta Google'ın rıza formu reklamların kişiselleştirilip kişiselleştirilmeyeceğini sorabilir. Hayır dersen kişiselleştirilmemiş reklam görürsün, oyun aynen çalışır.
 - **İzleme izni (iPhone):** iOS, oyunun seni başka uygulamalarda izleyip izleyemeyeceğini sorabilir. İzin vermezsen reklam kimliği paylaşılmaz, oyun aynen çalışır. Değiştirmek için: iPhone Ayarlar › Gizlilik ve Güvenlik › İzleme.
 - Reklamlar her yaşa uygun içerikle sınırlıdır.
+
+## Oyun istatistikleri (GameAnalytics)
+
+Oyunu iyileştirmek için GameAnalytics ile anonim oyun istatistikleri toplarız: açılan ekranlar ve süreleri, basılan düğmeler, maç sonuçları, reklam ve Tüy dükkânı adımları, satın alınan paket ve fiyatı, hata kodları. Ad, e-posta, oyuncu adı, Game Center kimliği ya da konum gönderilmez; GameAnalytics cihazı rastgele bir kimlikle sayar. AB, BK ve İsviçre'de bu veri yalnız rıza formunda izin verirseniz gönderilir. Ayarlar › Oyun istatistiklerini paylaş ile her zaman kapatabilirsiniz. GameAnalytics'in gizlilik politikası: [gameanalytics.com/privacy](https://gameanalytics.com/privacy)
 
 ## Ses, titreşim ve izinler
 
